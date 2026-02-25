@@ -35,7 +35,7 @@ add_shortcode('smpl_expert_card', function($atts, $content = null) {
         'alt' => 'Эксперт',
     ], $atts);
 
-    $img_url = esc_url(get_template_directory_uri() . '/static/img/img-test-case-page/' . $atts['img']);
+    $img_url = esc_url(get_template_directory_uri() . '/assets/img/img-test-case-page/' . $atts['img']);
 
     return '
     <div class="expert-card">

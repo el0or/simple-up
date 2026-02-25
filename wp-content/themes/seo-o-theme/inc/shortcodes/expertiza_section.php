@@ -47,7 +47,7 @@ add_shortcode('smpl_expertiza_card_content', function($atts, $content = null) {
 });
 
 add_shortcode('smpl_expertiza_card_badge', function() {
-    $img = get_template_directory_uri() . '/static/img/img-test-case-page/Arrow_left.svg';
+    $img = get_template_directory_uri() . '/assets/img/img-test-case-page/Arrow_left.svg';
     return '
         <div class="card__badge" aria-hidden="true">
             <img src="' . esc_url($img) . '" alt="" class="card__icon">

@@ -36,7 +36,7 @@ function feedback_card_shortcode($atts, $content = null) {
     $bg = $is_even ? '#7C55AE' : '';
     $border = $is_even ? '0' : '1px solid rgba(255,255,255,0.35)';
     $btn_border = $is_even ? '1px solid #fff' : 'none';
-    $img = get_template_directory_uri() . '/static/img/img-test-case-page/Group 11.png';
+    $img = get_template_directory_uri() . '/assets/img/img-test-case-page/Group2011.png';
 
     return '
         <div class="feedback-card" style="background:' . esc_attr($bg) . '; border:' . esc_attr($border) . ';">
