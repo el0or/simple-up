@@ -1,0 +1,460 @@
+@use "variables" as var;
+
+.footer {
+  background: #200e38;
+  font-family: "Inter";
+  font-weight: 400;
+  padding-bottom: 1.0416667vw;
+
+  .footer__container {
+    padding: 0 3.2vw;
+  }
+
+  .footer__body {
+    padding: 2.0833333vw 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5625vw;
+  }
+
+  .footer_left-side,
+  .footer__navigation,
+  .footer_right_side {
+    display: flex;
+  }
+
+  .footer_left-side {
+    width: 25%;
+    max-width: 18.2291667vw;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .footer__logo {
+      display: flex;
+      margin-bottom: 0.78125vw;
+
+      .logo_text {
+        padding: 0;
+
+        img {
+          width: 100%;
+          height: auto;
+          display: block;
+        }
+      }
+    }
+
+    .social_rights_container {
+      display: flex;
+      flex-direction: column;
+      row-gap: 1.5625vw;
+
+      .footer__contact {
+        display: flex;
+        flex-direction: column;
+        row-gap: 0.5208333vw;
+
+        .footer_tel-list {
+          .footer-contact__tel {
+            .footer_phone {
+              .footer_text {
+                color: #fff;
+                font-family: "Nunito Sans";
+                font-size: 0.8333333vw;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 160%;
+                margin: 0;
+              }
+            }
+          }
+        }
+      }
+
+      .footer_icons {
+        padding-top: 0.5208333vw;
+        display: flex;
+        align-items: center;
+        gap: 0.3645833vw;
+
+        a {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          text-decoration: none;
+
+          img {
+            width: 2.1875vw;
+            height: 2.1875vw;
+            display: block;
+          }
+        }
+      }
+
+      a {
+        text-decoration: none;
+
+        .rights_text {
+          color: #fff;
+          font-family: "Nunito Sans";
+          font-size: 0.8333333vw;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 150%;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+
+  .footer__navigation {
+    width: 50%;
+    justify-content: flex-end;
+
+    .footer__menu {
+      width: 90%;
+    }
+
+    .menu-footer__list {
+      width: 90%;
+      display: flex;
+      justify-content: flex-end;
+      column-gap: 1.0416667vw;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      .menu-footer__item {
+        > .menu-footer__link {
+          color: #8f6aaf;
+          font-family: "Nunito Sans";
+          font-size: 0.8333333vw;
+          font-style: normal;
+          font-weight: 700;
+          letter-spacing: 0.0416667vw;
+          text-transform: uppercase;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+
+      .sub-menu {
+        padding-top: 1.0416667vw;
+        gap: 0.5208333vw;
+        position: static;
+        display: flex;
+        flex-direction: column;
+        background-color: #200e38 !important;
+        margin: 0;
+        list-style: none;
+
+        > .menu-footer__item {
+          > .menu-footer__link {
+            color: #fff;
+            font-family: "Nunito Sans";
+            font-size: 0.8333333vw;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 150%;
+            letter-spacing: initial;
+            text-transform: initial;
+            text-decoration: none;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .footer_right_side {
+    width: 25%;
+    max-width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    
+    .footer-contact__title {
+      color: #8f6aaf;
+      font-family: "Nunito Sans";
+      font-size: 0.8333333vw;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 150%;
+      letter-spacing: 0.0416667vw;
+      text-transform: uppercase;
+      margin-bottom: 0.8333333vw;
+    }
+
+    .footer__contact {
+      display: flex;
+      flex-direction: column;
+      row-gap: 0.5208333vw;
+
+      .footer_tel-list {
+        .footer_phone {
+          color: #fff;
+          font-family: "Nunito Sans";
+          font-size: 1.0416667vw;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 150%;
+          white-space: nowrap;
+        }
+
+        .work_time {
+          color: #fcf9ff;
+          font-family: "Nunito Sans";
+          font-size: 0.7291667vw;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 150%;
+        }
+      }
+
+      .footer__adress {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.46875vw;
+        color: var.$main-white-color;
+        font-family: "Nunito Sans";
+        font-size: 0.8333333vw;
+        font-style: normal;
+        font-weight: 500;
+      }
+
+      .footer__adress__email {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.625vw;
+        font-family: "Nunito Sans";
+        font-size: 0.8333333vw;
+        font-style: normal;
+        font-weight: 500;
+
+        a {
+          color: #fff;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+
+    .footer_button {
+      margin-top: 0.8333333vw;
+
+      .button {
+        display: flex;
+        height: 2.6041667vw;
+        width: 9.8958333vw;
+        padding: 0.2083333vw 1.25vw;
+        justify-content: center;
+        align-items: center;
+        border-radius: 0.5208333vw;
+        border: 0.0520833vw solid #45256e;
+        gap: 0.5208333vw;
+        text-decoration: none;
+
+        .button_content {
+          display: flex;
+          justify-content: space-between;
+          color: #8f6aaf;
+          font-family: "Nunito Sans";
+          font-size: 0.7291667vw;
+          font-style: normal;
+          font-weight: 700;
+          letter-spacing: 0.0364583vw;
+          text-transform: uppercase;
+          white-space: nowrap;
+          margin-top: 0.0520833vw;
+        }
+      }
+    }
+  }
+
+  .cities {
+    color: #1a0930;
+    column-gap: 1.0416667vw;
+    display: flex;
+    font-size: 0.7291667vw;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 1.0416667vw;
+    background: #b37afd;
+    border-radius: 0.5208333vw;
+  }
+
+  @media (max-width: 910px) {
+    .footer__navigation {
+      justify-content: flex-end;
+    }
+  }
+
+  @media (max-width: 866px) {
+    .footer_left-side {
+      width: 22.5%;
+    }
+
+    .footer_right_side {
+      width: 27.5%;
+    }
+
+    .footer__navigation {
+      justify-content: flex-end;
+
+      .menu-footer__list {
+        width: 100%;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding-bottom: 5vw;
+
+    .footer__container {
+      padding: 0 6vw;
+    }
+
+    .footer__body {
+      padding: 8vw 0;
+      gap: 6vw;
+    }
+
+    .footer__navigation {
+      width: 100%;
+      justify-content: space-between;
+      flex-direction: row;
+      padding-bottom: 3vw;
+
+      .menu-footer__list {
+        width: 100%;
+        flex-direction: row;
+        gap: 6vw;
+        padding: 4vw 0;
+        justify-content: space-between;
+
+        .menu-footer__item > .menu-footer__link {
+          font-size: 3.6vw;
+          letter-spacing: 0.2vw;
+        }
+
+        .sub-menu {
+          padding-top: 3vw;
+
+          > .menu-footer__item > .menu-footer__link {
+            font-size: 3.6vw;
+          }
+        }
+      }
+    }
+
+    .footer_left-side,
+    .footer_right_side {
+      width: 100%;
+      max-width: 100%;
+      text-align: left;
+      padding-top: 3vw;
+    }
+
+    .footer_left-side {
+      .footer__logo {
+        .logo_text {
+          img {
+            width: 46vw;
+          }
+        }
+      }
+
+      .social_rights_container {
+        row-gap: 6vw;
+
+        .footer__contact {
+          .footer_text {
+            font-size: 3.6vw;
+          }
+        }
+
+        .footer_icons {
+          a {
+            img {
+              width: 10.5vw;
+              height: 10.5vw;
+            }
+          }
+        }
+
+        a {
+          .rights_text {
+            font-size: 3.6vw;
+          }
+        }
+      }
+    }
+
+    .footer_right_side {
+      .footer-contact__title {
+        font-size: 3.6vw;
+        margin-bottom: 4vw;
+      }
+
+      .footer__contact {
+        row-gap: 3vw;
+
+        .footer_tel-list {
+          .footer_phone {
+            font-size: 4.2vw;
+          }
+
+          .work_time {
+            font-size: 3.2vw;
+          }
+        }
+
+        .footer__adress,
+        .footer__adress__email {
+          font-size: 3.6vw;
+        }
+      }
+
+      .footer_button {
+        margin-top: 5vw;
+
+        .button {
+          width: 56vw;
+          height: 12vw;
+          border-radius: 2.5vw;
+          padding: 1vw 6vw;
+
+          .button_content {
+            font-size: 3.4vw;
+            letter-spacing: 0.18vw;
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 460px) {
+    .footer__navigation {
+      .menu-footer__list {
+        flex-direction: column;
+        gap: 3vw;
+      }
+    }
+
+    .menu-footer__link {
+      font-size: 3.8vw;
+    }
+  }
+}

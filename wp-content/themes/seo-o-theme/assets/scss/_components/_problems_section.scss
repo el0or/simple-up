@@ -1,0 +1,235 @@
+.problems {
+  background: linear-gradient(180deg, #1A0930 0%, #511C96 100%);
+  padding: 1.25vw 0 1.25vw;
+
+  &__title {
+    font-size: 2.35vw;
+    font-weight: 400;
+    margin-bottom: 1.56vw;
+    color: #fff;
+    font-family: Unbounded;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.67vw;
+    margin-bottom: 4.17vw;
+  }
+}
+
+.problem-card {
+  background: rgba(0, 0, 0, 0.1);
+  border: 0.05vw solid #fff;
+  border-radius: 2.08vw;
+  padding: 1.67vw;
+  position: relative;
+  height: 100vw;
+  max-height: 19.79vw;
+  display: flex;
+  flex-direction: column;
+
+  &__title {
+    font-size: 1.67vw;
+    font-weight: 500;
+    color: #fff;
+    min-height: 5.73vw;
+    line-height: 140%;
+    font-family: Unbounded;
+  }
+
+  &__subtitle {
+    color: #fff;
+    max-width: 15.63vw;
+    font-size: 1.04vw;
+    margin-top: 2.34vw;
+    flex-grow: 1;
+    font-family: "Nunito Sans";
+  }
+
+  &__image {
+    position: absolute;
+    bottom: -1.56vw;
+    right: -2.6vw;
+    width: 14.58vw;
+    height: 14.58vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+  }
+}
+
+.conclusion {
+  display: flex;
+  align-items: center;
+  gap: 1.25vw;
+  background: #fff;
+  border-radius: 2.6vw;
+  padding: 2.08vw;
+  max-width: 31.25vw;
+  width: 100%;
+  max-height: 10.42vw;
+  height: 100vw;
+  margin: 0;
+  position: relative;
+
+  &__arrow {
+    position: absolute;
+    top: -0.83vw;
+    left: 3.13vw;
+    color: #8e25bf;
+    transform: rotate(-45deg);
+  }
+
+  &__content {
+    display: flex;
+    gap: 1.67vw;
+    width: 100%;
+  }
+
+  &__text {
+    text-align: center;
+    font-size: 1.25vw;
+    font-weight: 500;
+    color: #2c1a57;
+    margin: 0;
+    line-height: 150%;
+    flex-grow: 1;
+    font-family: "Nunito Sans";
+  }
+
+  &__image {
+    position: absolute;
+    top: -1.56vw;
+    right: -22.4vw;
+    width: 20.83vw;
+    height: 20.83vw;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    rotate: 5deg;
+
+    img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+  }
+}
+
+.card__badge__conclusion {
+  position: absolute;
+  right: -2.08vw;
+  top: -2.08vw;
+  width: 6.25vw;
+  height: 6.25vw;
+  background: radial-gradient(
+    120% 120% at 30% 30%,
+    #ffffff 0%,
+    #f6f2ff 70%,
+    #efeaff 100%
+  );
+  color: #411677;
+  border-radius: 50%;
+  border: 0.78vw solid #3e1572;
+  display: grid;
+  place-items: center;
+  transition: transform 220ms ease, background-color 220ms ease, color 220ms ease;
+  box-shadow: 0 0.42vw 1.04vw rgba(0, 0, 0, 0.25),
+    inset 0 0 0 0.1vw rgba(255, 255, 255, 0.6);
+}
+
+.card__icon_conclusion {
+  width: 2.6vw;
+  height: 2.6vw;
+  rotate: -40deg;
+}
+@media (max-width: 768px) {
+  .problems {
+    padding: 6vw 0;
+
+    &__title {
+      font-size: 6vw;
+      text-align: center;
+      margin-bottom: 6vw;
+    }
+
+    &__grid {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 4vw;
+      padding: 0 4vw;
+    }
+  }
+
+  .problem-card {
+    flex: 0 0 80vw; // ширина карточки
+    max-height: none;
+    height: auto;
+    padding: 6vw;
+    border-radius: 6vw;
+
+    &__title {
+      font-size: 5vw;
+      min-height: auto;
+    }
+
+    &__subtitle {
+      font-size: 4vw;
+      max-width: 100%;
+      margin-top: 4vw;
+    }
+
+    &__image {
+      position: relative;
+      bottom: auto;
+      right: auto;
+      width: 40vw;
+      height: 40vw;
+      margin: 4vw auto 0;
+    }
+  }
+
+  .conclusion {
+    flex-direction: column;
+    max-width: 90vw;
+    max-height: none;
+    height: auto;
+    padding: 6vw;
+    border-radius: 6vw;
+    box-sizing: border-box;
+
+    &__text {
+      margin-top: 12vw;
+      font-size: 4.5vw;
+    }
+
+    &__image {
+      position: relative;
+      right: auto;
+      top: auto;
+      width: 50vw;
+      height: 50vw;
+      margin-top: 4vw;
+    }
+  }
+
+  .card__badge__conclusion {
+    width: 14vw;
+    height: 14vw;
+    border-width: 2vw;
+  }
+
+  .card__icon_conclusion {
+    width: 6vw;
+    height: 6vw;
+  }
+}

@@ -1,11 +1,179 @@
 
-@use 'variables';
+@use 'variables' as var;
 @use 'mixins';
 @use '_components/header';
 @use '_components/footer';
+@use '_components/main_banner';
+@use '_components/problems_section';
+@use '_components/solutions_section';
+@use '_components/expertiza_section';
+@use '_components/cases_section';
+@use '_components/feedback_section';
+@use '_components/service_section';
+@use '_components/about_section';
+@use '_components/experts_section';
+@use '_components/guarantees_section';
 
-html, body {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
+body {
+  position: relative;
+  height: 100%;
+  background: #1a0930;
+  z-index: 3;
+  overflow-x: hidden;
+  font-family: "Nunito Sans";
 }
+
+p, span {
+  font-family: "Nunito Sans";
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+  padding: 0;
+  cursor: default;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Unbounded";
+}
+
+a,
+a:visited {
+  color: var.$main-white-color;
+}
+
+main.page {
+  margin-top: 68px;
+}
+
+.d-none {
+  display: none;
+}
+
+.background-reviews {
+  position: absolute;
+  width: 449.03px;
+  height: 367.72px;
+  left: 70px;
+  background: radial-gradient(
+    50.09% 124.66% at 65.27% 55.89%,
+    rgba(73, 0, 107, 0.396) 0%,
+    rgba(255, 31, 233, 0.4) 57.07%,
+    rgba(222, 129, 255, 0.4) 100%
+  );
+  filter: blur(100px);
+  transform: rotate(-36.12deg);
+}
+
+.background-reviews__triple-stars {
+  position: absolute;
+  z-index: 40;
+}
+
+.wrapper {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+._container {
+  margin: 0 auto;
+  padding: 0 3.2vw;
+
+  .about__title {
+    font-size: 2.34vw;
+    font-weight: 400;
+    margin-bottom: 1.56vw;
+    color: #fff;
+    font-family: "Unbounded";
+
+    @media (max-width: 768px) {
+        font-size: 6vw;
+        margin-bottom: 6vw;
+        text-align: center;
+    }
+  }
+}
+._container ._container {
+  padding: 0;
+}
+
+.page {
+  flex: 1 1 auto;
+  color: var.$main-white-color;
+  font-family: "Inter";
+}
+
+._h2 {
+  font-family: "Inter";
+  font-style: Medium;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 48px;
+  text-align: center;
+  color: var.$main-white-color;
+}
+
+.cookie-popup {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 95%;
+  max-width: 900px;
+  background: #570f65;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  z-index: 1000;
+
+  .cookie-btn {
+    color: #f7f2ff;
+    background: #6025bf;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background: #5f438c;
+    }
+  }
+
+  @media (max-width: 768px) {
+    font-size: 10px;
+    padding: 10px 15px;
+
+    .cookie-btn {
+      padding: 7px 15px;
+      font-size: 12px;
+      border-radius: 10px;
+    }
+  }
+}
+
+@font-face {
+    font-family: "Inter";
+    src: local("Inter"), url("../fonts/Inter/Inter-Regular.woff2") format("woff2"),
+      url("../fonts/Inter/Inter-Regular.woff") format("woff"),
+      url("../fonts/Inter/Inter-Regular.ttf") format("ttf"),
+      url("../fonts/Inter/Inter-Regular.eot") format("eot");
+  }
+@font-face {
+    font-family: "Open Sans";
+    src: local("Open Sans"),
+      url("../fonts/Open_Sans/OpenSans-Regular.woff2") format("woff2"),
+      url("../fonts/Open_Sans/OpenSans-Regular.woff") format("woff"),
+      url("../fonts/Open_Sans/OpenSans-Regular.ttf") format("ttf"),
+      url("../fonts/Open_Sans/OpenSans-Regular.eot") format("eot");
+  }
+ 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="7.0173mm" height="4.7165mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" viewBox="0 0 702 472" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   
+    .fil0 {fill:black}
+    .fil1 {fill:black;fill-rule:nonzero}
+   
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"></metadata>
+  <path class="fil0" d="M326 371c28,0 50,22 50,50 0,27 -22,49 -50,49 -27,0 -50,-22 -50,-49 0,-28 23,-50 50,-50z" id="id_101" style="fill: rgb(255, 255, 255);"></path>
+  <path class="fil0" d="M564 372c28,0 50,22 50,50 0,27 -22,50 -50,50 -28,0 -50,-23 -50,-50 0,-28 22,-50 50,-50z" id="id_102" style="fill: rgb(255, 255, 255);"></path>
+  <polygon class="fil0" points="177,52 702,52 630,275 303,275 " id="id_103" style="fill: rgb(255, 255, 255);"></polygon>
+  <path class="fil1" d="M28 0l82 0 171 310c99,-1 197,0 297,0 30,0 47,1 47,23 0,21 -14,24 -44,24l-327 0 -172 -310c-20,0 -39,0 -59,0 -29,0 -34,-46 5,-47z" id="id_104" style="fill: rgb(255, 255, 255);"></path>
+ </g>
+</svg>

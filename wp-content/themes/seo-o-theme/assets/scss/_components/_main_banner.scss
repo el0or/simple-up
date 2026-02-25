@@ -1,0 +1,292 @@
+.case_page_background {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  height: 43.06vw;
+  background: linear-gradient(99deg, #361750 0%, #300f4c 100%);
+  background-image: url(../img/cases_background.svg),
+    linear-gradient(99deg, #361750 0%, #300f4c 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @media (max-width: 768px) {
+    height: 219vw;
+  }
+}
+
+.seo_tag {
+  display: inline-flex;
+  padding: 0.42vw 0.52vw 0.42vw 0.83vw;
+  justify-content: center;
+  align-items: center;
+  gap: 0.26vw;
+  border-radius: 3.13vw;
+  border: 0.05vw solid #4b3162;
+
+  .seo_tag_text {
+    color: #8f6aaf;
+    text-align: center;
+    font-family: "Nunito Sans";
+    font-size: 0.83vw;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 0.04vw;
+    text-transform: uppercase;
+  }
+
+  img {
+    width: 1.25vw;
+    height: 0.99vw;
+  }
+
+  @media (max-width: 768px) {
+    padding: 2.13vw 2.67vw 2.13vw 4.27vw;
+    gap: 1.33vw;
+    border-radius: 16vw;
+    border-width: 0.27vw;
+
+    .seo_tag_text {
+      font-size: 3.73vw;
+      letter-spacing: 0.19vw;
+    }
+
+    img {
+      width: 5.33vw;
+      height: 4.27vw;
+    }
+  }
+}
+
+.case_page_block {
+  padding-top: 5.21vw;
+  display: flex;
+  height: 33.07vw;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.08vw;
+
+  .case_page_title {
+    color: #fff;
+    font-family: Unbounded;
+    font-size: 2.34vw;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 140%;
+    text-transform: uppercase;
+  }
+
+  .case_page_description {
+    color: #fff;
+    font-family: "Nunito Sans";
+    font-size: 0.94vw;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+  }
+
+  .case_button_container {
+    width: 13.5vw;
+  }
+
+  a.case_button {
+    display: flex;
+    height: 3.13vw;
+    cursor: pointer;
+    padding: 0.73vw 1.82vw;
+    justify-content: center;
+    align-items: center;
+    gap: 0.52vw;
+    border-radius: 0.42vw;
+    background: linear-gradient(86deg, #6025bf, #8e25bf);
+    background-size: 200% 100%;
+    background-position: right center;
+    transition: background-position 4s ease, transform 0.3s ease;
+    text-decoration: none;
+  }
+
+  a.case_button:hover {
+    background-position: left center;
+  }
+
+  .case_button p {
+    margin: 0;
+    color: #fff;
+    font-family: "Nunito Sans";
+    font-size: 0.83vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: 0.04vw;
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 768px) {
+    padding-top: 10.67vw;
+    height: auto;
+    gap: 5.33vw;
+
+    .case_page_title {
+      font-size: 7.47vw;
+    }
+
+    .case_page_description {
+      font-size: 4.27vw;
+    }
+
+    .case_button_container {
+      width: 64vw;
+    }
+
+    a.case_button {
+      height: 14.4vw;
+      padding: 3.2vw 7.47vw;
+      border-radius: 2.13vw;
+    }
+
+    .case_button p {
+      font-size: 3.73vw;
+      letter-spacing: 0.19vw;
+    }
+  }
+}
+
+.cases_section_wrapper {
+  padding-top: 0;
+}
+
+.page__cases-block.cases,
+.cases_block {
+  padding-bottom: 0;
+}
+
+.smpl-slider-section {
+  .title_arrows {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2.6vw;
+
+    ._h2 {
+      margin: 0;
+      flex-grow: 1;
+      text-align: center;
+      min-width: 0;
+      white-space: nowrap;
+    }
+  }
+
+  .cases-cards-swiper {
+    width: 100%;
+    overflow: hidden;
+
+    .swiper-wrapper {
+      align-items: stretch;
+    }
+
+    .swiper-slide {
+      height: auto;
+      display: flex;
+    }
+
+    .card {
+      height: 100%;
+      width: 100%;
+      display: flex;
+    }
+
+    .case_box {
+      box-sizing: border-box;
+      display: flex;
+      width: 100%;
+      height: 100%;
+      padding: 2vw;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.52vw;
+      border-radius: 1.04vw;
+      background: #fff;
+    }
+
+    .box_text_title {
+      color: #1a0930;
+      font-family: Unbounded;
+      font-size: 3.33vw;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 140%;
+    }
+
+    .box_text_description {
+      color: #1a0930;
+      font-family: "Nunito Sans";
+      font-size: 1.04vw;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 140%;
+    }
+
+    .cases-cards-prev,
+    .cases-cards-next {
+      width: 2.08vw;
+      height: 2.08vw;
+    }
+
+    .cases-cards-pagination {
+      margin-top: 1.04vw;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .title_arrows {
+      margin-bottom: 6.67vw;
+
+      ._h2 {
+        white-space: normal;
+      }
+    }
+
+    .cases-cards-swiper {
+      .case_box {
+        padding: 5.33vw 6.4vw 6.4vw 6.4vw;
+        border-radius: 4.27vw;
+        gap: 2.67vw;
+      }
+
+      .box_text_title {
+        font-size: 10.67vw;
+      }
+
+      .box_text_description {
+        font-size: 4.27vw;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .smpl-slider-section {
+    .cases-cards-swiper {
+      overflow: visible;
+
+      .swiper-wrapper {
+        display: flex;
+        gap: 1.25vw;
+        align-items: stretch;
+      }
+
+      .swiper-slide {
+        width: auto !important;
+        flex: 1 1 0;
+        display: flex;
+      }
+
+      .cases-cards-prev,
+      .cases-cards-next,
+      .cases-cards-pagination {
+        display: none !important;
+      }
+    }
+  }
+}

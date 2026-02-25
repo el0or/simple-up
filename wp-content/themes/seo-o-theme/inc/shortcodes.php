@@ -24,3 +24,20 @@ add_shortcode('seo-o_info', function ($atts = [], $content = null) {
   </div>
   <?php return ob_get_clean();
 });
+
+function br_clean($content) {
+    $content = do_shortcode($content);
+    $content = preg_replace('/<br\s*\/?>/i', '', $content);
+    return trim($content);
+}
+
+require_once get_template_directory() . '/inc/shortcodes/main_banner.php';
+require_once get_template_directory() . '/inc/shortcodes/problems_section.php';
+require_once get_template_directory() . '/inc/shortcodes/solutions_section.php';
+require_once get_template_directory() . '/inc/shortcodes/expertiza_section.php';
+require_once get_template_directory() . '/inc/shortcodes/cases_section.php';
+require_once get_template_directory() . '/inc/shortcodes/feedback_section.php';
+require_once get_template_directory() . '/inc/shortcodes/service_section.php';
+require_once get_template_directory() . '/inc/shortcodes/about_section.php';
+require_once get_template_directory() . '/inc/shortcodes/experts_section.php';
+require_once get_template_directory() . '/inc/shortcodes/guarantees_section.php';

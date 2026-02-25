@@ -1,0 +1,348 @@
+.header {
+  background:#1a0930;
+  font-family: "Nunito Sans", sans-serif;
+  border-bottom: 1px rgba(255, 255, 255, 0.06);
+
+  .header__hr {
+    border: none;
+    border-top: 1px solid #3f3354;
+  }
+
+  .header__container {
+    max-width: none;
+    padding: 0 3.2vw;
+  }
+
+  .header_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4.4vw;
+    gap: 1.4vw;
+  }
+
+  .header__burger {
+    display: none;
+  }
+
+  .header__logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+    .logo_text {
+      display: flex;
+      align-items: center;
+
+      img {
+        display: block;
+        width: 10.8vw;
+        height: auto;
+      }
+    }
+  }
+
+  .header__menu {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+
+    .menu__list {
+      display: flex;
+      align-items: center;
+      gap: 2.4vw;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      .menu__item {
+        margin: 0;
+        padding: 0;
+
+        .menu__link,
+        a {
+          color: rgba(255, 255, 255, 0.86);
+          text-decoration: none;
+          font-size: 0.9vw;
+          line-height: 1.1vw;
+          letter-spacing: 0.02vw;
+          transition: opacity 0.2s ease;
+
+          &:hover {
+            opacity: 1;
+          }
+        }
+      }
+    }
+  }
+
+  .header__hrVert {
+    width: 0.1vw;
+    height: 5vw;
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 2vw;
+  }
+
+  .header__contact {
+    display: flex;
+    align-items: center;
+    gap: 0.9vw;
+
+    .header__contact_telefon {
+      a {
+        color: rgba(255, 255, 255, 0.92);
+        text-decoration: none;
+        font-size: 1vw;
+        line-height: 1.2vw;
+        font-weight: 500;
+        white-space: nowrap;
+
+        &:hover {
+          opacity: 0.9;
+        }
+      }
+    }
+
+    .header__brands_wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.6vw;
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.6vw;
+        height: 2.6vw;
+        transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+
+        &:hover {
+          transform: translateY(-0.08vw);
+          background: rgba(255, 255, 255, 0.09);
+          border-color: rgba(255, 255, 255, 0.22);
+        }
+
+        img {
+          width: 1.45vw;
+          height: 1.45vw;
+          object-fit: contain;
+          display: block;
+        }
+      }
+
+      .fbTelegaIcon img {
+        width: 1.5vw;
+        height: 1.5vw;
+      }
+    }
+
+    .header__contact_telefon-mob,
+    .header__contact_wa-mob,
+    .header_contact_href {
+      display: none;
+    }
+  }
+
+  .xs-show {
+    display: none;
+  }
+  .xs-hide {
+    display: block;
+  }
+}
+
+.header {
+  @media (max-width: 768px) {
+    .xs-hide {
+      display: none !important;
+    }
+
+    .xs-show {
+      display: block !important;
+    }
+
+    .header__container {
+      width: 100vw;
+      max-width: none;
+      padding: 0 5vw;
+      position: relative;
+      z-index: 50;
+    }
+
+    .header_wrapper {
+      height: 18vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4vw;
+    }
+
+    .header__burger {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 10vw;
+      height: 10vw;
+      position: relative;
+      cursor: pointer;
+
+      span,
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        width: 7.5vw;
+        height: 0.5vw;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 2vw;
+        transition: transform 0.25s ease, top 0.25s ease, opacity 0.2s ease;
+      }
+
+      span {
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      &::before {
+        top: 3vw;
+      }
+
+      &::after {
+        top: 7vw;
+      }
+    }
+
+    &.is-open {
+      .header__burger {
+        span {
+          opacity: 0;
+        }
+        &::before {
+          top: 50%;
+          transform: translateY(-50%) rotate(45deg);
+        }
+        &::after {
+          top: 50%;
+          transform: translateY(-50%) rotate(-45deg);
+        }
+      }
+    }
+
+    .header__logo {
+      display: flex;
+      align-items: center;
+
+      .logo_text img {
+        width: 34vw;
+        height: auto;
+        display: block;
+      }
+    }
+
+    .header__hrVert {
+      display: none;
+    }
+
+    .header__contact {
+      display: flex;
+      align-items: center;
+      gap: 3vw;
+
+      .header__contact_telefon,
+      .header_contact_href,
+      .header__contact_telefon-mob,
+      .header__contact_wa-mob {
+        display: none !important;
+      }
+
+      .header__brands_wrap {
+        display: flex !important;
+        align-items: center;
+        gap: 3vw !important;
+        margin: 0 !important;
+
+        a {
+          width: 12vw;
+          height: 12vw;
+          border-radius: 50%;
+          border: 0.4vw solid rgba(255, 255, 255, 0.85);
+          background: transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          img {
+            width: 6.2vw;
+            height: 6.2vw;
+            display: block;
+          }
+        }
+      }
+    }
+
+    .header__menu.menu {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 40;
+
+      transform: translateY(-110%);
+      opacity: 0;
+      pointer-events: none;
+
+      background: rgba(20, 6, 34, 0.92);
+      backdrop-filter: blur(1.6vw);
+      -webkit-backdrop-filter: blur(1.6vw);
+
+      transition: transform 0.35s ease, opacity 0.25s ease;
+
+      padding-top: 22vw;
+      padding-left: 6vw;
+      padding-right: 6vw;
+
+      .menu__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        display: flex;
+        flex-direction: column;
+        gap: 5vw;
+
+        .menu__item {
+          margin: 0;
+          padding: 0;
+
+          a {
+            color: rgba(255, 255, 255, 0.92);
+            text-decoration: none;
+            font-size: 5.2vw;
+            line-height: 6.2vw;
+            letter-spacing: 0.08vw;
+            font-weight: 500;
+            display: inline-block;
+            padding: 1vw 0;
+          }
+        }
+      }
+
+      .sub-menu {
+        display: none;
+      }
+    }
+
+    &.is-open {
+      .header__menu.menu {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+    }
+  }
+}
+
+body.menu-lock {
+  overflow: hidden;
+}
