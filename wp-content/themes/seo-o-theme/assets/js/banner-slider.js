@@ -1,46 +1,50 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const sliders = document.querySelectorAll('.cases-cards-swiper');
+document.addEventListener("DOMContentLoaded", () => {
+  if (typeof Swiper === "undefined") return;
+
+  const swiperDefaults = {
+    speed: 500,
+    grabCursor: true,
+    touchRatio: 1,
+    resistance: true,
+    resistanceRatio: 0.85,
+    watchOverflow: true,
+    observer: true,
+    observeParents: true,
+    keyboard: { enabled: true },
+    a11y: { enabled: true },
+  };
+
+  const sliders = document.querySelectorAll(".cases-cards-swiper");
 
   sliders.forEach((el) => {
-    let swiperInstance = null;
-
-    const enableSwiper = () => {
-      swiperInstance = new Swiper(el, {
-        loop: false,
-        spaceBetween: 16,
-        slidesPerView: 1.1,
-
-        navigation: {
-          nextEl: el.querySelector('.cases-cards-next'),
-          prevEl: el.querySelector('.cases-cards-prev'),
+    new Swiper(el, {
+      ...swiperDefaults,
+      loop: true,
+      speed: 550,
+      slidesPerView: 1,
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+      spaceBetween: 14,
+      breakpoints: {
+        480: {
+          slidesPerView: 1,
+          spaceBetween: 16,
         },
-
-        pagination: {
-          el: el.querySelector('.cases-cards-pagination'),
-          clickable: true,
+        768: {
+          slidesPerView: 2,
+          spaceBetween: 18,
         },
-      });
-    };
-
-    const disableSwiper = () => {
-      if (swiperInstance) {
-        swiperInstance.destroy(true, true);
-        swiperInstance = null;
-      }
-    };
-
-    const checkScreen = () => {
-      if (window.innerWidth < 768) {
-        if (!swiperInstance) {
-          enableSwiper();
-        }
-      } else {
-        disableSwiper();
-      }
-    };
-
-    checkScreen();
-
-    window.addEventListener('resize', checkScreen);
+        1024: {
+          slidesPerView: 3,
+          spaceBetween: 20,
+        },
+        1366: {
+          slidesPerView: 3,
+          spaceBetween: 24,
+        },
+      },
+    });
   });
 });

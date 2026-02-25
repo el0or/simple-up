@@ -9,8 +9,8 @@ function feedback_carousel_shortcode($atts, $content = null) {
                 Отзывы
             </h2>
             <div class="bg-bars-feedback" aria-hidden="true"></div>
-            <div class="feedback-carousel">
-                <div class="feedback-track">
+            <div class="feedback-carousel swiper feedback-swiper">
+                <div class="swiper-wrapper">
                     <?php echo do_shortcode($content); ?>
                 </div>
             </div>
@@ -21,9 +21,9 @@ function feedback_carousel_shortcode($atts, $content = null) {
 }
 add_shortcode('feedback_carousel', 'feedback_carousel_shortcode');
 
-// Контейнер с карточками (одна лента)
+// Контейнер с карточками (слайды внутри swiper-wrapper)
 function feedback_cards_shortcode($atts, $content = null) {
-    return '<div class="feedback-cards">' . do_shortcode($content) . '</div>';
+    return do_shortcode($content);
 }
 add_shortcode('feedback_cards', 'feedback_cards_shortcode');
 
@@ -39,6 +39,7 @@ function feedback_card_shortcode($atts, $content = null) {
     $img = get_template_directory_uri() . '/assets/img/img-test-case-page/Group2011.png';
 
     return '
+        <div class="swiper-slide">
         <div class="feedback-card" style="background:' . esc_attr($bg) . '; border:' . esc_attr($border) . ';">
             <div class="feedback-card-text">' . do_shortcode($content) . '</div>
             <div class="feedback-card-btn_img">
@@ -47,6 +48,7 @@ function feedback_card_shortcode($atts, $content = null) {
                     <img loading="lazy" src="' . esc_url($img) . '" alt="user">
                 </div>
             </div>
+        </div>
         </div>';
 }
 add_shortcode('feedback_card', 'feedback_card_shortcode');

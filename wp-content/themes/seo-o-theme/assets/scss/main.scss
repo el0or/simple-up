@@ -43,7 +43,7 @@ a:visited {
 }
 
 main.page {
-  margin-top: 68px;
+  margin-top: 4.25rem;
 }
 
 .d-none {
@@ -52,16 +52,16 @@ main.page {
 
 .background-reviews {
   position: absolute;
-  width: 449.03px;
-  height: 367.72px;
-  left: 70px;
+  width: 28.064rem;
+  height: 22.983rem;
+  left: 4.375rem;
   background: radial-gradient(
     50.09% 124.66% at 65.27% 55.89%,
     rgba(73, 0, 107, 0.396) 0%,
     rgba(255, 31, 233, 0.4) 57.07%,
     rgba(222, 129, 255, 0.4) 100%
   );
-  filter: blur(100px);
+  filter: blur(6.25rem);
   transform: rotate(-36.12deg);
 }
 
@@ -79,6 +79,9 @@ main.page {
 ._container {
   margin: 0 auto;
   padding: 0 3.2vw;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
 
   .about__title {
     font-size: 2.34vw;
@@ -107,30 +110,30 @@ main.page {
 ._h2 {
   font-family: "Inter";
   font-style: Medium;
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: 500;
-  line-height: 48px;
+  line-height: 1.2;
   text-align: center;
   color: var.$main-white-color;
 }
 
 .cookie-popup {
   position: fixed;
-  bottom: 20px;
+  bottom: 1.25rem;
   left: 50%;
   transform: translateX(-50%);
   width: 95%;
-  max-width: 900px;
+  max-width: 56.25rem;
   background: #570f65;
   color: white;
-  padding: 20px 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 1.25rem 1.875rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.25rem 1.25rem rgba(0, 0, 0, 0.15);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  font-size: 16px;
+  gap: 1.25rem;
+  font-size: 1rem;
   font-family: "Inter", sans-serif;
   z-index: 1000;
 
@@ -138,9 +141,9 @@ main.page {
     color: #f7f2ff;
     background: #6025bf;
     border: none;
-    padding: 12px 24px;
-    font-size: 16px;
-    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 0.5rem;
     cursor: pointer;
     transition: background 0.3s ease;
 
@@ -150,13 +153,13 @@ main.page {
   }
 
   @media (max-width: 768px) {
-    font-size: 10px;
-    padding: 10px 15px;
+    font-size: 0.625rem;
+    padding: 0.625rem 0.938rem;
 
     .cookie-btn {
-      padding: 7px 15px;
-      font-size: 12px;
-      border-radius: 10px;
+      padding: 0.438rem 0.938rem;
+      font-size: 0.75rem;
+      border-radius: 0.625rem;
     }
   }
 }

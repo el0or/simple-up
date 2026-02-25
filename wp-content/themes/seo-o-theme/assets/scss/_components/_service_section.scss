@@ -1,6 +1,8 @@
+@use "../variables" as var;
+
 .services {
   background: linear-gradient(180deg, #1a0930 0%, #511c96 100%);
-  padding: 3.91vw 0;
+  padding: var.$section-space-y-desktop 0;
 
   &__grid {
     display: grid;
@@ -60,7 +62,7 @@
 
 @media (max-width: 768px) {
   .services {
-    padding: 10vw 0;
+    padding: var.$section-space-y-mobile 0;
 
     &__grid {
       grid-template-columns: 1fr;

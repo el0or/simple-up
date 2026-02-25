@@ -1,5 +1,7 @@
+@use "../variables" as var;
+
 .feedback {
-  padding: 3.91vw 0;
+  padding: var.$section-space-y-desktop 0;
   background: linear-gradient(180deg, #511c96 0%, #1a0930 100%);
   position: relative;
 
@@ -23,20 +25,28 @@
     opacity: 0.95;
   }
 
-  .feedback-cards {
+  .feedback-swiper {
     position: relative;
     z-index: 10;
+    overflow: hidden;
+    padding: 0 0 2vw 0;
+  }
+
+  .feedback-swiper .swiper-wrapper {
+    align-items: stretch;
+  }
+
+  .feedback-swiper .swiper-slide {
+    height: auto;
     display: flex;
-    gap: 2.60vw;
-    padding: 0 0 0.42vw 0;
   }
 
   .feedback-card {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    flex: 0 0 26.04vw;
-    width: 26.04vw;
+    width: 100%;
+    flex: 1;
     border: 0.10vw solid var(--card-border);
     border-radius: 2.60vw;
     padding: 1.56vw;
@@ -90,25 +100,12 @@
 
   .feedback-carousel {
     position: relative;
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-    scroll-behavior: smooth;
-    -webkit-overflow-scrolling: touch;
-
-    &::-webkit-scrollbar {
-      display: none;
-    }
-  }
-
-  .feedback-track {
-    display: flex;
-    width: max-content;
   }
 }
 
 @media (max-width: 768px) {
   .feedback {
-    padding: 10vw 0;
+    padding: var.$section-space-y-mobile 0;
 
     &__title {
       font-size: 6.5vw;
@@ -123,24 +120,11 @@
       background-position: center bottom;
     }
 
-    .feedback-carousel {
-      overflow-x: auto;
-      padding-bottom: 2vw;
-    }
-
-    .feedback-track {
-      gap: 4vw;
-      padding: 0 5vw;
-    }
-
-    .feedback-cards {
-      gap: 4vw;
-      padding: 0;
+    .feedback-swiper {
+      padding-bottom: 6vw;
     }
 
     .feedback-card {
-      flex: 0 0 85vw;
-      width: 85vw;
       padding: 5vw;
       border-radius: 6vw;
       border-width: 0.3vw;

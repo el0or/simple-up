@@ -1,6 +1,8 @@
+@use "../variables" as var;
+
 .problems {
   background: linear-gradient(180deg, #1A0930 0%, #511C96 100%);
-  padding: 1.25vw 0 1.25vw;
+  padding: var.$section-space-y-desktop 0;
 
   &__title {
     font-size: 2.35vw;
@@ -153,7 +155,7 @@
 }
 @media (max-width: 768px) {
   .problems {
-    padding: 6vw 0;
+    padding: var.$section-space-y-mobile 0;
 
     &__title {
       font-size: 6vw;
