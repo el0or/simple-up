@@ -1,0 +1,251 @@
+@use "../variables" as var;
+
+.services-page {
+  padding: var.$section-space-y-desktop 0;
+
+  &__title {
+    font-family: Unbounded;
+    font-size: var.$section-title-desktop;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 1.88vw;
+    font-weight: 300;
+    line-height: 1.2;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.15vw;
+  }
+
+  .service-card {
+    padding: 1.56vw;
+    background: rgba(26, 9, 48, 0.5);
+    border: 0.05vw solid #3b2367;
+    border-radius: 0.94vw;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 1.04vw;
+
+    &__title {
+      font-family: Unbounded;
+      font-size: 1.46vw;
+      font-weight: 500;
+      line-height: 1.35;
+      color: #fff;
+      margin: 0;
+    }
+
+    &__price {
+      font-family: Nunito Sans;
+      font-size: 0.94vw;
+      font-weight: 600;
+      color: #a97aff;
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    &__description {
+      font-family: Nunito Sans;
+      font-size: 0.73vw;
+      line-height: 1.5;
+      color: #7c55ae;
+      flex: 1 1 auto;
+      margin: 0;
+
+      p {
+        margin: 0 0 0.52vw 0;
+        font-family: Nunito Sans;
+        font-size: 0.73vw;
+        line-height: 1.5;
+        color: #7c55ae;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    &__buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 0.63vw;
+      margin-top: 0.52vw;
+    }
+
+    .service-button-row {
+      display: flex;
+      gap: 0.63vw;
+
+      &:first-child {
+        .service-button {
+          width: 100%;
+        }
+      }
+
+      &:last-child {
+        .service-button {
+          flex: 1 1 0;
+        }
+      }
+    }
+
+    .service-button {
+      font-family: Nunito Sans;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.63vw 1.30vw;
+      border-radius: 0.63vw;
+      background: linear-gradient(105deg, #6025bf 0%, #8e25bf 100%);
+      color: #fff;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-weight: 700;
+      font-size: 0.68vw;
+      box-shadow: 0 0.31vw 0.83vw rgba(122, 60, 255, 0.35);
+      transition: filter 0.2s ease;
+      border: none;
+      cursor: pointer;
+
+      &:hover {
+        filter: brightness(1.05);
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .services-page {
+    padding: var.$section-space-y-mobile 0;
+
+    ._container {
+      padding-left: 4vw;
+      padding-right: 4vw;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    &__title {
+      font-size: var.$section-title-mobile;
+      margin-bottom: 5vw;
+      text-align: center;
+      word-wrap: break-word;
+      hyphens: auto;
+    }
+
+    &__grid {
+      grid-template-columns: 1fr;
+      gap: 5vw;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .service-card {
+      padding: 4vw;
+      border-radius: 4vw;
+      border-width: 0.3vw;
+      gap: 4vw;
+      min-width: 0;
+      width: 100%;
+      box-sizing: border-box;
+
+      &__title {
+        font-size: 5vw;
+        line-height: 1.2;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+      }
+
+      &__price {
+        font-size: 3.6vw;
+      }
+
+      &__description {
+        font-size: 3vw;
+        line-height: 1.4;
+
+        p {
+          font-size: 3vw;
+          line-height: 1.4;
+          margin-bottom: 2.5vw;
+        }
+      }
+
+      &__buttons {
+        gap: 3vw;
+        margin-top: 2vw;
+      }
+
+      .service-button-row {
+        gap: 3vw;
+      }
+
+      .service-button {
+        padding: 3.2vw 5vw;
+        border-radius: 2.5vw;
+        font-size: 3.6vw;
+        box-shadow: 0 1.6vw 4vw rgba(122, 60, 255, 0.25);
+        box-sizing: border-box;
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .services-page {
+    padding: var.$section-space-y-mobile 0;
+
+    ._container {
+      padding-left: 5vw;
+      padding-right: 5vw;
+    }
+
+    &__title {
+      font-size: var.$section-title-mobile;
+      margin-bottom: 6vw;
+    }
+
+    &__grid {
+      gap: 6vw;
+    }
+
+    .service-card {
+      padding: 5vw;
+      gap: 5vw;
+
+      &__title {
+        font-size: 5.5vw;
+      }
+
+      &__price {
+        font-size: 4vw;
+      }
+
+      &__description {
+        font-size: 3.2vw;
+
+        p {
+          font-size: 3.2vw;
+          margin-bottom: 3vw;
+        }
+      }
+
+      &__buttons {
+        gap: 4vw;
+      }
+
+      .service-button-row {
+        gap: 4vw;
+      }
+
+      .service-button {
+        padding: 4vw 5vw;
+        font-size: 4vw;
+      }
+    }
+  }
+}

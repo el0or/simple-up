@@ -1,0 +1,152 @@
+@use "../variables" as var;
+
+.results_section {
+  margin: 5.21vw 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3.65vw;
+  border-radius: 1.56vw;
+
+  .results_title {
+    color: var.$white;
+    font-family: Unbounded;
+    font-size: 2.34vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .results_text {
+    color: var.$white;
+    font-family: "Nunito Sans";
+    font-size: 1.04vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .results_conversion {
+    display: flex;
+    flex-direction: column;
+    gap: 1.56vw;
+
+    .results_conversion_title {
+      color: var.$white;
+      font-family: "Nunito Sans";
+      font-size: 1.04vw;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+    }
+
+    .results_conversion_list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.52vw;
+      list-style: disc;
+      padding: 0 0 0 1.56vw;
+      margin: 0;
+
+      .results_conversion_item {
+        color: var.$white;
+        font-family: "Nunito Sans";
+        font-size: 1.04vw;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.5;
+
+        .results_conversion_percent {
+          color: var.$purple-bright;
+        }
+      }
+    }
+  }
+
+  .results_cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.08vw;
+    margin-top: 2.08vw;
+  }
+
+  .results_card {
+    background: var.$white;
+    border-radius: 1.04vw;
+    padding: 2.08vw 2.6vw;
+    display: flex;
+    flex-direction: column;
+    gap: 0.78vw;
+    border: 0.1vw solid rgba(0, 0, 0, 0.1);
+
+    .results_card_percent {
+      color: var.$purple-bright;
+      font-family: Unbounded;
+      font-size: 2.6vw;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+
+    .results_card_text {
+      color: var.$text;
+      font-family: "Nunito Sans";
+      font-size: 1.04vw;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .results_section {
+    margin: 15vw 0;
+    padding: 6vw 5vw;
+    border-radius: 4vw;
+    gap: 8vw;
+
+    .results_title {
+      font-size: 6vw;
+    }
+
+    .results_text {
+      font-size: 3.5vw;
+    }
+
+    .results_conversion {
+      gap: 4vw;
+
+      .results_conversion_title {
+        font-size: 3.5vw;
+      }
+
+      .results_conversion_list {
+        gap: 2vw;
+
+        .results_conversion_item {
+          font-size: 3.5vw;
+        }
+      }
+    }
+
+    .results_cards {
+      grid-template-columns: 1fr;
+      gap: 5vw;
+      margin-top: 5vw;
+    }
+
+    .results_card {
+      padding: 5vw 4vw;
+      border-radius: 3vw;
+      gap: 3vw;
+
+      .results_card_percent {
+        font-size: 8vw;
+      }
+
+      .results_card_text {
+        font-size: 3.5vw;
+      }
+    }
+  }
+}

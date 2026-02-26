@@ -11,8 +11,10 @@ add_action('after_setup_theme', function () {
   add_theme_support('post-thumbnails');
   add_theme_support('html5', ['search-form','gallery','caption','comment-list','comment-form']);
   register_nav_menus([
-    'primary'     => __('Primary Menu', 'seo_o'),
-    'main_menu'   => __('Main Menu', 'seo_o'),
+    'primary'              => __('Primary Menu', 'seo_o'),
+    'main_menu'            => __('Main Menu', 'seo_o'),
+    'footer_services_menu' => __('Footer Services Menu', 'seo_o'),
+    'footer_about_menu'    => __('Footer About Menu', 'seo_o'),
   ]);
 });
 

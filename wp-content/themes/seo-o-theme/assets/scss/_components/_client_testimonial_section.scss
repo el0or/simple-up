@@ -1,0 +1,135 @@
+@use "../variables" as var;
+
+.client_testimonial_section {
+  margin: 5.21vw 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3.65vw;
+  background: var.$purple-dark;
+  padding: 3.65vw 4.27vw;
+  border-radius: 1.56vw;
+
+  .client_testimonial_header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.52vw;
+
+    .client_testimonial_title {
+      color: var.$white;
+      font-family: Unbounded;
+      font-size: 2.34vw;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+  }
+
+  .client_testimonial_text {
+    color: var.$white;
+    font-family: "Nunito Sans";
+    font-size: 1.04vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+    quotes: "\201C" "\201D" "\2018" "\2019";
+    
+    &::before {
+      content: open-quote;
+    }
+    
+    &::after {
+      content: close-quote;
+    }
+  }
+
+  .client_testimonial_footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.08vw;
+
+    .client_testimonial_info {
+      display: flex;
+      flex-direction: column;
+      gap: 0.52vw;
+
+      .client_testimonial_name {
+        color: var.$white;
+        font-family: Unbounded;
+        font-size: 1.25vw;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+
+      .client_testimonial_position {
+        color: var.$white;
+        font-family: "Nunito Sans";
+        font-size: 0.94vw;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+    }
+
+    .client_testimonial_logo_button {
+      background: var.$purple-bright;
+      color: var.$white;
+      border: none;
+      border-radius: 0.52vw;
+      padding: 0.78vw 1.56vw;
+      font-family: "Nunito Sans";
+      font-size: 0.94vw;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .client_testimonial_section {
+    margin: 15vw 0;
+    padding: 6vw 5vw;
+    border-radius: 4vw;
+    gap: 8vw;
+
+    .client_testimonial_header {
+      gap: 2vw;
+
+      .client_testimonial_title {
+        font-size: 6vw;
+      }
+    }
+
+    .client_testimonial_text {
+      font-size: 3.5vw;
+    }
+
+    .client_testimonial_footer {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4vw;
+
+      .client_testimonial_info {
+        gap: 2vw;
+
+        .client_testimonial_name {
+          font-size: 4.5vw;
+        }
+
+        .client_testimonial_position {
+          font-size: 3.5vw;
+        }
+      }
+
+      .client_testimonial_logo_button {
+        border-radius: 2vw;
+        padding: 3vw 5vw;
+        font-size: 3.5vw;
+      }
+    }
+  }
+}

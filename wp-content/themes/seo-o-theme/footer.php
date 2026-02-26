@@ -1,7 +1,7 @@
 </main>
 
-<footer itemscope itemtype="http://schema.org/WPFooter" class="footer">
-  <div itemscope itemtype="http://schema.org/Organization" class="footer__container _container">
+<footer class="footer">
+  <div class="footer__container _container">
     <div class="footer__body">
       <div class="footer_left-side">
         <div class="footer__logo">
@@ -37,17 +37,38 @@
       </div>
 
       <div class="footer__navigation">
-        <?php
-          wp_nav_menu( array(
-            'container'       => 'nav',
-            'container_class' => 'footer__menu menu-footer',
-            'menu_class'      => 'menu-footer__list',
-            'fallback_cb'     => 'wp_page_menu',
-            'link_class'      => 'menu-footer__link',
-            'theme_location'  => 'footer_menu',
-            'add_li_class'    => 'menu-footer__item'
-          ) );
-        ?>
+        <nav class="footer__menu menu-footer">
+          <ul class="menu-footer__list">
+            <li class="menu-footer__item">
+              <span class="menu-footer__link">Услуги</span>
+              <?php
+                wp_nav_menu( array(
+                  'container'       => false,
+                  'menu_class'      => 'sub-menu',
+                  'fallback_cb'     => false,
+                  'link_class'      => 'menu-footer__link',
+                  'theme_location'  => 'footer_services_menu',
+                  'add_li_class'    => 'menu-footer__item',
+                  'items_wrap'      => '<ul class="%2$s">%3$s</ul>',
+                ) );
+              ?>
+            </li>
+            <li class="menu-footer__item">
+              <span class="menu-footer__link">О компании</span>
+              <?php
+                wp_nav_menu( array(
+                  'container'       => false,
+                  'menu_class'      => 'sub-menu',
+                  'fallback_cb'     => false,
+                  'link_class'      => 'menu-footer__link',
+                  'theme_location'  => 'footer_about_menu',
+                  'add_li_class'    => 'menu-footer__item',
+                  'items_wrap'      => '<ul class="%2$s">%3$s</ul>',
+                ) );
+              ?>
+            </li>
+          </ul>
+        </nav>
       </div>
 
       <div class="footer_right_side">
@@ -75,73 +96,10 @@
             <div class="button_content">Оставить заявку</div>
           </a>
         </div>
-
-        </div>
-      </div>  
+      </div>
     </div>
-          <?php
-            // $args = array(
-            //   'container'       => 'nav',          
-            //   'container_class' => 'header__menu menu',           
-            //   'menu_class'      => 'menu__list',          
-            //   'fallback_cb'     => 'wp_page_menu',            
-            //   'link_class'     => 'menu__link',           
-            //   'theme_location'  => 'main_menu',
-            //   'add_li_class'    => 'menu__item',
-            //   'container_atts'  => array(
-            //     'role'      => 'navigation',
-            //     'itemscope' => '',
-            //     'itemtype'  => 'http://schema.org/SiteNavigationElement',
-            //   ),     
-            //   'items_wrap'  => '<ul itemprop="about" itemscope="" itemtype="http://schema.org/ItemList" id="%1$s" class="%2$s">%3$s</ul>',
-            //   'echo'          => false,               
-            // );
-            // $temp_menu = wp_nav_menu($args);
-            // // $temp_menu = str_replace('<a', '<a itemprop="url" ', $temp_menu);
-            // // $temp_menu = str_replace('<li', '<li itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ItemList" ', $temp_menu);
-            // $temp_menu = str_replace('<ul class="sub-menu"', '<ul class="sub-menu" itemprop="itemListElement" itemscope="" itemtype="http://schema.org/ItemList"', $temp_menu);
-            // preg_match_all("~<a (.*?)>(.*)</a>~", $temp_menu, $matchesz);
-            // foreach($matchesz[0] as $value){
-            //   if(strpos($value, "<span") === false){
-            //     $temp_value = preg_replace("~<a (.*?)>(.*)</a>~", "<a $1><span itemprop='name'>$2</span></a>", $value);
-
-            //     $temp_menu = str_replace($value, $temp_value, $temp_menu);
-            //   }else{
-            //     $temp_value = str_replace("<span", "<span itemprop='name'", $value);
-
-            //     $temp_menu = str_replace($value, $temp_value, $temp_menu);
-            //   }
-            // }
-            // echo $temp_menu;
-          ?>
-          
-          <!-- <div class="cities">
-            <span>Москва</span>
-            <span>Сочи</span>
-            <span>Новосибирск</span>
-            <span>Ростов-на-Дону</span>
-            <span>Уфа</span>
-            <span>Красноярск</span>
-            <span>Волгоград</span>
-            <span>Краснодар</span>
-            <span>Тюмень</span>
-            <span>Тольятти</span>
-            <span>Набережные Челны</span>
-            <span>Казань</span>
-            <span>Воронеж</span>
-            <span>Екатеринбург</span>
-            <span>Ижевск</span>
-            <span>Краснодар</span>
-            <span>Нижний Новгород</span>
-            <span>Омск</span>
-            <span>Пермь</span>
-            <span>Самара</span>
-            <span>Саратов</span>
-            <span>Санкт-Петербург</span>
-            <span>Челябинск</span>
-          </div> -->
-        </div>
-    </footer>   
+  </div>
+</footer>   
     <div id="cookie-popup" class="cookie-popup">
       <div class="cookie-text">
         Для улучшения работы сайта мы используем файлы cookie. Вы всегда можете отключить файлы cookie в настройках браузера.
@@ -149,16 +107,6 @@
       <button id="cookie-accept" class="cookie-btn">Хорошо</button>
     </div>
 
-    <!-- <div id="feedBack" class="smpl-modal">
-      <div class="smpl-modal-dialog">
-        <div class="smpl-modal-content">
-          <div class="smpl-modal-body"> 
-            <a href="#close" title="Close" class="smpl-modal-close">&times;</a>   
-            <?php echo do_shortcode('[service_selection]'); ?>
-          </div>
-      </div>
-
-    </div> -->
  </div>
  <script>
   document.addEventListener("DOMContentLoaded", function () {

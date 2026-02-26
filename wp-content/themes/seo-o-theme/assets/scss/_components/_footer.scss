@@ -122,13 +122,16 @@
     .menu-footer__list {
       width: 90%;
       display: flex;
-      justify-content: flex-end;
+      justify-content: space-around;
       column-gap: 1.0416667vw;
       margin: 0;
       padding: 0;
       list-style: none;
 
       .menu-footer__item {
+        display: flex;
+        flex-direction: column;
+        
         > .menu-footer__link {
           color: #8f6aaf;
           font-family: "Nunito Sans";
@@ -138,15 +141,17 @@
           letter-spacing: 0.0416667vw;
           text-transform: uppercase;
           text-decoration: none;
+          cursor: default;
+          pointer-events: none;
 
           &:hover {
-            text-decoration: underline;
+            text-decoration: none;
           }
         }
       }
 
       .sub-menu {
-        padding-top: 1.0416667vw;
+        padding: 0.9vw 0.2vw;
         gap: 0.5208333vw;
         position: static;
         display: flex;
@@ -155,8 +160,8 @@
         margin: 0;
         list-style: none;
 
-        > .menu-footer__item {
-          > .menu-footer__link {
+        li {
+          a {
             color: #fff;
             font-family: "Nunito Sans";
             font-size: 0.8333333vw;
@@ -166,7 +171,7 @@
             letter-spacing: initial;
             text-transform: initial;
             text-decoration: none;
-
+  
             &:hover {
               text-decoration: underline;
             }
@@ -339,7 +344,7 @@
 
       .menu-footer__list {
         width: 100%;
-        flex-direction: row;
+        flex-direction: column;
         gap: 6vw;
         padding: 4vw 0;
         justify-content: space-between;
@@ -350,10 +355,12 @@
         }
 
         .sub-menu {
-          padding-top: 3vw;
+          padding: 3vw 0.2vw;
 
-          > .menu-footer__item > .menu-footer__link {
-            font-size: 3.6vw;
+          li {
+            a {
+              font-size: 3.6vw;
+            }
           }
         }
       }
@@ -380,8 +387,15 @@
         row-gap: 6vw;
 
         .footer__contact {
-          .footer_text {
-            font-size: 3.6vw;
+          .footer_tel-list {
+            .footer-contact__tel {
+              .footer_phone {
+                .footer_text {
+                  margin-top: 4vw;
+                  font-size: 4vw;
+                }
+              }
+            }
           }
         }
 
@@ -450,11 +464,35 @@
       .menu-footer__list {
         flex-direction: column;
         gap: 3vw;
+
+        .sub-menu {
+          li {
+            a {
+              font-size: 4vw;
+            }
+          }
+        }
       }
     }
 
     .menu-footer__link {
       font-size: 3.8vw;
+    }
+
+    .footer_left-side {
+      .social_rights_container {
+        .footer__contact {
+          .footer_tel-list {
+            .footer-contact__tel {
+              .footer_phone {
+                .footer_text {
+                  font-size: 4.2vw;
+                }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }

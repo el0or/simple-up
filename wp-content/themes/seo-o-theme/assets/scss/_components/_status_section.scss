@@ -1,0 +1,118 @@
+@use "../variables" as var;
+
+/* Общий стиль */
+.status {
+  display: grid;
+  margin-top: 5.21vw;
+  grid-template-rows: repeat(3, auto); /* три карточки по вертикали */
+  gap: 2.92vw;
+  align-items: stretch; /* тянет все карточки до одинаковой высоты */
+}
+
+.status_block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10.42vw;
+  padding: 1.35vw 8.44vw;
+  gap: 0.99vw;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Стили для разных зон */
+.status_block_red {
+  background: red;
+  color: #fff;
+}
+.status_block_yellow {
+  background: #fff835;
+  color: black;
+}
+.status_block_green {
+  background: #96d84c;
+  color: black;
+}
+
+/* Заголовок */
+.status_block .title p {
+  font-family: Unbounded;
+  font-size: 1.25vw;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+}
+
+.status_block .description,
+.status_block {
+  font-family: Unbounded;
+  font-size: 1.04vw;
+  line-height: normal;
+}
+.content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.52vw;
+}
+.status_block_yellow,
+.status_block_green {
+  .content {
+    .final_description {
+      color: #000;
+      font-family: Unbounded;
+      font-size: 1.04vw;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+  }
+}
+
+/* При открытии */
+.status_block.active .content {
+  display: flex;
+}
+
+/* ==== Мобильный режим ==== */
+@media (max-width: 768px) {
+  .status {
+    margin-top: 15vw;
+    gap: 8vw;
+  }
+
+  .status_block {
+    border-radius: 20vw;
+    padding: 4vw 6vw;
+    gap: 3vw;
+  }
+
+  .status_block .title p {
+    font-size: 4.5vw;
+  }
+
+  .status_block .description,
+  .status_block {
+    font-size: 3.5vw;
+  }
+
+  .content {
+    gap: 2vw;
+  }
+
+  .status_block_yellow,
+  .status_block_green {
+    .content {
+      .final_description {
+        font-size: 3.5vw;
+      }
+    }
+  }
+
+  .status_block .content {
+    display: none; /* скрыт по умолчанию */
+  }
+  .status_block.active .content {
+    display: flex; /* показывается при активе */
+  }
+}
