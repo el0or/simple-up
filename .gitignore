@@ -10,7 +10,7 @@ wp-content/debug.log
 !database/
 !wp-content/
 !wp-content/themes/
-!wp-content/themes/vag-theme/**
+!wp-content/themes/seo-o-theme/**
 !.github/
 # Игнорировать зависимости
 /node_modules/
@@ -19,10 +19,10 @@ wp-content/debug.log
 .vscode/
 .idea/
 
-# Игнор темы vag-theme
-wp-content/themes/vag-theme/node_modules/
-wp-content/themes/vag-theme/assets/css/*.map
-wp-content/themes/vag-theme/.yarn/
-wp-content/themes/vag-theme/.DS_Store
-wp-content/themes/vag-theme/dist/*.map
+# Игнор темы seo-o-theme
+wp-content/themes/seo-o-theme/node_modules/
+wp-content/themes/seo-o-theme/assets/css/*.map
+wp-content/themes/seo-o-theme/.yarn/
+wp-content/themes/seo-o-theme/.DS_Store
+wp-content/themes/seo-o-theme/dist/*.map
 
