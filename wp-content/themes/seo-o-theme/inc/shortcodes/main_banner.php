@@ -2,7 +2,7 @@
 
 add_shortcode('smpl_cases_section', function($atts, $content = null) {
     return '<section class="cases_section_wrapper">
-        ' . do_shortcode($content) . '
+        ' . br_clean($content) . '
     </section>';
 });
 

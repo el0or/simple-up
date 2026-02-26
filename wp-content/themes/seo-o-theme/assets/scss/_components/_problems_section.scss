@@ -8,7 +8,7 @@
     font-size: var.$section-title-desktop;
     font-weight: 400;
     margin-bottom: 1.56vw;
-    color: #fff;
+    color: var.$white;
     font-family: Unbounded;
   }
 
@@ -19,18 +19,35 @@
     margin-bottom: 4.17vw;
 
     &.problems-swiper {
-      display: block;
-      overflow: hidden;
+      @media (min-width: 768px) {
+        display: block;
+      }
+      
+      @media (max-width: 767px) {
+        display: block;
+        overflow: hidden;
+      }
     }
   }
 
   .problems-swiper .swiper-wrapper {
     align-items: stretch;
+    
+    @media (min-width: 768px) {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.67vw;
+    }
   }
 
   .problems-swiper .swiper-slide {
     height: auto;
     display: flex;
+    
+    @media (min-width: 768px) {
+      width: auto !important;
+      margin-right: 0 !important;
+    }
   }
 
   .problems-swiper .swiper-slide .problem-card {

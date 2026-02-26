@@ -1,4 +1,3 @@
-
 <?php
 if ( ! defined('ABSPATH') ) { exit; }
 
@@ -75,6 +74,7 @@ add_action('wp_enqueue_scripts', function () {
 });
 
 require_once get_template_directory() . '/inc/shortcodes.php';
+require_once get_template_directory() . '/inc/breadcrumbs.php';
 
 function topland_register_settings() {
     add_option('topland_city', 'Ростов-на-Дону');

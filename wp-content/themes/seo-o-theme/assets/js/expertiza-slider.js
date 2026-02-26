@@ -130,22 +130,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Problems carousel (grid on desktop, slider on mobile)
   const problemsSwiper = document.querySelector(".problems-swiper");
-  if (problemsSwiper) {
-    new Swiper(problemsSwiper, {
-      ...swiperDefaults,
-      slidesPerView: 1,
-      spaceBetween: 16,
-      loop: true,
-      breakpoints: {
-        320: {
-          slidesPerView: 1,
-          spaceBetween: 16,
-        },
-        768: {
-          slidesPerView: 3,
-          spaceBetween: 24,
-        },
-      },
-    });
+  let problemsSwiperInstance = null;
+
+  function initProblemsSwiper() {
+    if (!problemsSwiper) return;
+
+    const isMobile = window.innerWidth < 768;
+
+    if (isMobile && !problemsSwiperInstance) {
+      // Инициализируем слайдер только на мобильных
+      problemsSwiperInstance = new Swiper(problemsSwiper, {
+        ...swiperDefaults,
+        slidesPerView: 1,
+        spaceBetween: 16,
+        loop: true,
+      });
+    } else if (!isMobile && problemsSwiperInstance) {
+      // Уничтожаем слайдер на десктопе
+      problemsSwiperInstance.destroy(true, true);
+      problemsSwiperInstance = null;
+    }
   }
+
+  // Инициализация при загрузке
+  initProblemsSwiper();
+
+  // Переинициализация при изменении размера окна
+  let resizeTimer;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      initProblemsSwiper();
+    }, 250);
+  });
 });

@@ -121,4 +121,7 @@
         </header>
     </div>
 <main class="page">
+    <?php if (!is_front_page()) {
+        seo_o_breadcrumbs();
+    } ?>
     

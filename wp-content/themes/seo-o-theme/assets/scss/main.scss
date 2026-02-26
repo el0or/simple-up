@@ -22,6 +22,10 @@
 @use '_components/results_section';
 @use '_components/position_growth_section';
 @use '_components/client_testimonial_section';
+@use '_components/error_page';
+@use '_components/breadcrumbs';
+@use '_components/seo_process_section';
+@use '_components/text_section';
 
 body {
   position: relative;
@@ -49,10 +53,6 @@ h1, h2, h3, h4, h5, h6 {
 a,
 a:visited {
   color: var.$main-white-color;
-}
-
-main.page {
-  margin-top: 4.25rem;
 }
 
 .d-none {

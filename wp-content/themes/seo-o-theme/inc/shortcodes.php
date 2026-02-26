@@ -1,4 +1,3 @@
-
 <?php
 if ( ! defined('ABSPATH') ) { exit; }
 
@@ -50,3 +49,5 @@ require_once get_template_directory() . '/inc/shortcodes/solution_section.php';
 require_once get_template_directory() . '/inc/shortcodes/results_section.php';
 require_once get_template_directory() . '/inc/shortcodes/position_growth_section.php';
 require_once get_template_directory() . '/inc/shortcodes/client_testimonial_section.php';
+require_once get_template_directory() . '/inc/shortcodes/seo_process_section.php';
+require_once get_template_directory() . '/inc/shortcodes/text_section.php';
