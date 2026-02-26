@@ -227,7 +227,7 @@
 
     .cases-header .solutions__title,
     .solutions__title {
-      font-size: 5.5vw;
+      font-size: var.$section-title-mobile;
       line-height: 1.2;
       text-align: center;
       word-wrap: break-word;
@@ -391,7 +391,7 @@
 
 @media (max-width: 480px) {
   .cases {
-    padding: 8vw 0;
+    padding: var.$section-space-y-mobile 0;
 
     ._container {
       padding-left: 5vw;
@@ -400,8 +400,9 @@
 
     .cases-header .solutions__title,
     .solutions__title {
-      font-size: 6.5vw;
+      font-size: var.$section-title-mobile;
       margin-bottom: 4vw;
+      text-align: center;
     }
 
     .cards-grid {

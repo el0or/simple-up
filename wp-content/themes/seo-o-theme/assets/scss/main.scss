@@ -84,14 +84,14 @@ main.page {
   box-sizing: border-box;
 
   .about__title {
-    font-size: 2.34vw;
+    font-size: var.$section-title-desktop;
     font-weight: 400;
     margin-bottom: 1.56vw;
     color: #fff;
     font-family: "Unbounded";
 
     @media (max-width: 768px) {
-        font-size: 6vw;
+        font-size: var.$section-title-mobile;
         margin-bottom: 6vw;
         text-align: center;
     }

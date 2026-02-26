@@ -11,9 +11,17 @@ add_action('after_setup_theme', function () {
   add_theme_support('post-thumbnails');
   add_theme_support('html5', ['search-form','gallery','caption','comment-list','comment-form']);
   register_nav_menus([
-    'primary' => __('Primary Menu', 'seo_o')
+    'primary'     => __('Primary Menu', 'seo_o'),
+    'main_menu'   => __('Main Menu', 'seo_o'),
   ]);
 });
+
+add_filter('nav_menu_css_class', function ($classes, $item, $args) {
+  if (isset($args->add_li_class)) {
+    $classes[] = $args->add_li_class;
+  }
+  return $classes;
+}, 10, 3);
 
 add_action('wp_enqueue_scripts', function () {
     $dist_css = get_template_directory() . '/assets/css/main.css';

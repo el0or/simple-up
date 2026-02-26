@@ -4,7 +4,7 @@
   padding: var.$section-space-y-desktop 0;
 
   &__title {
-    font-size: 2.34vw;
+    font-size: var.$section-title-desktop;
     font-weight: 400;
     margin-bottom: 1.56vw;
     color: #fff;
@@ -142,8 +142,9 @@
     padding: var.$section-space-y-mobile 0;
 
     &__title {
-      font-size: 6.5vw;
+      font-size: var.$section-title-mobile;
       margin-bottom: 4vw;
+      text-align: center;
       text-align: center;
     }
 

@@ -127,4 +127,25 @@ document.addEventListener("DOMContentLoaded", () => {
       },
     });
   }
+
+  // Problems carousel (grid on desktop, slider on mobile)
+  const problemsSwiper = document.querySelector(".problems-swiper");
+  if (problemsSwiper) {
+    new Swiper(problemsSwiper, {
+      ...swiperDefaults,
+      slidesPerView: 1,
+      spaceBetween: 16,
+      loop: true,
+      breakpoints: {
+        320: {
+          slidesPerView: 1,
+          spaceBetween: 16,
+        },
+        768: {
+          slidesPerView: 3,
+          spaceBetween: 24,
+        },
+      },
+    });
+  }
 });

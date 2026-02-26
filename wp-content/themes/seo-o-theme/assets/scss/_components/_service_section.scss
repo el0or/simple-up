@@ -31,7 +31,7 @@
   }
 
   .service__title {
-    font-size: 2.08vw;
+    font-size: var.$section-title-desktop;
     line-height: 1.05;
     margin: 0 0 0.94vw;
     font-weight: 400;
@@ -74,11 +74,22 @@
       padding: 6vw;
       gap: 4vw;
       min-height: auto;
+
+      &:nth-child(odd) {
+        border: 0.05vw solid rgba(255, 255, 255, 0.6);
+        background: transparent;
+      }
+
+      &:nth-child(even) {
+        background: #7c55ae;
+        border: none;
+      }
     }
 
     .service__title {
-      font-size: 6vw;
+      font-size: var.$section-title-mobile;
       margin-bottom: 3vw;
+      text-align: center;
       line-height: 1.1;
     }
 
