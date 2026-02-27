@@ -1,0 +1,109 @@
+@use "../variables" as var;
+
+.error-404-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5.21vw 0;
+  background: #1a0930;
+
+  .error-404-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 2.08vw;
+    max-width: 62.5vw;
+    margin: 0 auto;
+  }
+
+  .error-404-number {
+    color: var.$purple-bright;
+    font-family: Unbounded;
+    font-size: 12.5vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 1.04vw;
+  }
+
+  .error-404-title {
+    color: var.$white;
+    font-family: Unbounded;
+    font-size: 3.13vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 1.04vw;
+  }
+
+  .error-404-text {
+    color: var.$white;
+    font-family: "Nunito Sans";
+    font-size: 1.25vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-bottom: 2.08vw;
+    opacity: 0.9;
+  }
+
+  .error-404-button {
+    display: inline-block;
+    padding: 1.35vw 2.6vw;
+    background: linear-gradient(90deg, #6025bf 0%, #8e25bf 100%);
+    color: var.$white;
+    font-family: Unbounded;
+    font-size: 1.25vw;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration: none;
+    border-radius: 1.04vw;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 1.04vw;
+
+    &:hover {
+      transform: translateY(-0.21vw);
+      box-shadow: 0 0.52vw 1.56vw rgba(96, 37, 191, 0.4);
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .error-404-page {
+    padding: 15vw 0;
+
+    .error-404-content {
+      gap: 6vw;
+      max-width: 90vw;
+    }
+
+    .error-404-number {
+      font-size: 25vw;
+      margin-bottom: 4vw;
+    }
+
+    .error-404-title {
+      font-size: 8vw;
+      margin-bottom: 4vw;
+    }
+
+    .error-404-text {
+      font-size: 4vw;
+      margin-bottom: 8vw;
+    }
+
+    .error-404-button {
+      padding: 4vw 8vw;
+      font-size: 4vw;
+      border-radius: 3vw;
+      margin-top: 4vw;
+    }
+  }
+}
