@@ -71,6 +71,14 @@ add_action('wp_enqueue_scripts', function () {
         '1.0.0',
         true
     );
+
+    wp_enqueue_script(
+        'phone-mask',
+        get_template_directory_uri() . '/assets/js/phone-mask.js',
+        [],
+        '1.0.0',
+        true
+    );
 });
 
 require_once get_template_directory() . '/inc/shortcodes.php';

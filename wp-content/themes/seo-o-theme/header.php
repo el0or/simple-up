@@ -16,7 +16,7 @@
             <!-- Desktop Version -->
             <div class="header__container _container xs-hide">
                 <div class="header_wrapper">
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
@@ -39,17 +39,16 @@
                     
                     <div class="header__contact">
                         <div class="header__brands_wrap">
-                            <a href="https://t.me/<?php echo esc_html(get_option('topland_tg')); ?>" target="_blank" class="fbTelegaIcon" onclick="ym(92542014,'reachGoal','клик по телеге в шапке'); return true;">
+                            <a href="https://t.me/<?php echo esc_html(get_option('topland_tg')); ?>" target="_blank" class="fbTelegaIcon">
                                 <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_telegram.svg" alt="Telegram">
                             </a>
-                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header_contact_href" onclick="ym(92542014,'reachGoal','Задайте вопрос в What'sApp'); return true;">
+                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header_contact_href">
                                 <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_whatsapp.svg" alt="WhatsApp">
                             </a>
                         </div>
                         <div class="header__hrVert"></div>
                         <div class="header__contact_telefon">
-                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>"
-                                onclick="ym(92542014,'reachGoal','<?php echo esc_js(get_option('topland_phone')); ?>'); return true;">
+                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>">
                                 <?php echo esc_html(get_option('topland_phone')); ?>
                             </a>
                         </div>
@@ -63,18 +62,24 @@
                     <div class="header__burger">
                         <span></span>
                     </div>
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
                     </div>
                     <div class="header__contact">
                         <div class="header__brands_wrap">
-                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>" class="header__contact_telefon-mob" onclick="ym(92542014,'reachGoal','<?php echo esc_js(get_option('topland_phone')); ?>'); return true;">
-                                <img src="<?php echo get_template_directory_uri() ?>/assets/img/phone.svg" alt="Phone">
+                            <a href="https://t.me/<?php echo esc_html(get_option('topland_tg')); ?>" target="_blank" class="fbTelegaIcon">
+                                <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_telegram.svg" alt="Telegram">
                             </a>
-                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header__contact_wa-mob" onclick="ym(92542014,'reachGoal','Задайте вопрос в What'sApp'); return true;">
+                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header_contact_href">
                                 <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_whatsapp.svg" alt="WhatsApp">
+                            </a>
+                        </div>
+                        <div class="header__hrVert"></div>
+                        <div class="header__contact_telefon">
+                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>">
+                                <?php echo esc_html(get_option('topland_phone')); ?>
                             </a>
                         </div>
                     </div>
@@ -87,18 +92,24 @@
                     <div class="menu__close">
                         <span></span>
                     </div>
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
                     </div>
                     <div class="header__contact">
                         <div class="header__brands_wrap">
-                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>" class="header__contact_telefon-mob" onclick="ym(92542014,'reachGoal','<?php echo esc_js(get_option('topland_phone')); ?>'); return true;">
-                                <img src="<?php echo get_template_directory_uri() ?>/assets/img/phone.svg" alt="Phone">
+                            <a href="https://t.me/<?php echo esc_html(get_option('topland_tg')); ?>" target="_blank" class="fbTelegaIcon">
+                                <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_telegram.svg" alt="Telegram">
                             </a>
-                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header__contact_wa-mob" onclick="ym(92542014,'reachGoal','Задайте вопрос в What'sApp'); return true;">
+                            <a href="https://wa.me/<?php echo esc_html(get_option('topland_wa')); ?>" target="_blank" class="header_contact_href">
                                 <img src="<?php echo get_template_directory_uri() ?>/assets/img/header_whatsapp.svg" alt="WhatsApp">
+                            </a>
+                        </div>
+                        <div class="header__hrVert"></div>
+                        <div class="header__contact_telefon">
+                            <a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>">
+                                <?php echo esc_html(get_option('topland_phone')); ?>
                             </a>
                         </div>
                     </div>

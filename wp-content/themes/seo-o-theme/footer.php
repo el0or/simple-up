@@ -5,9 +5,11 @@
     <div class="footer__body">
       <div class="footer_left-side">
         <div class="footer__logo">
+          <?php if (!is_front_page()) : ?><a href="<?php echo esc_url(home_url('/')); ?>" class="footer__logo-link"><?php endif; ?>
           <div class="logo_text">
             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
           </div>
+          <?php if (!is_front_page()) : ?></a><?php endif; ?>
         </div>
 
         <div class="social_rights_container">
@@ -15,7 +17,7 @@
             <div class="footer_tel-list">
               <div class="footer-contact__tel">
                 <div class="footer_phone">
-                  <p class="footer_text">© 2018–2025. Веб студия «Simple-Up» Все права защищены</p>
+                  <p class="footer_text">© 2018–2026. Веб студия «Simple-Up» Все права защищены</p>
                 </div>
               </div>
             </div>
@@ -76,7 +78,7 @@
 
         <div class="footer__contact footer-contact">
           <div class="footer_tel-list">
-            <div class="footer_phone">+7 950 853 17 84</div>
+            <div class="footer_phone"><a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>"><?php echo esc_html(get_option('topland_phone')); ?></a></div>
             <div class="work_time">пн-пт с 9:00 до 18:00</div>
           </div>
 

@@ -213,6 +213,11 @@
           font-weight: 600;
           line-height: 150%;
           white-space: nowrap;
+
+          a {
+            color: inherit;
+            text-decoration: none;
+          }
         }
 
         .work_time {
@@ -400,6 +405,8 @@
         }
 
         .footer_icons {
+          gap: 2.5vw;
+
           a {
             img {
               width: 10.5vw;
