@@ -1,0 +1,647 @@
+@use "../variables" as var;
+
+.expertiza {
+  padding: var.$section-space-y-desktop 0;
+
+  &__title {
+    font-size: var.$section-title-desktop;
+    font-weight: 400;
+    color: #fff;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    font-family: "Unbounded";
+  }
+
+  .container-expertiza {
+    margin: 0 auto;
+    padding: 0 3.2vw;
+    height: 100%;
+  }
+
+  .carousel {
+    position: relative;
+    overflow: hidden;
+
+    &__track {
+      display: flex;
+      gap: 1.56vw;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      transition: transform 0.2s ease-out;
+
+      &.active {
+        cursor: grabbing;
+      }
+    }
+  }
+
+  .cards-expertiza {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(13.54vw, 1fr));
+    gap: 5.21vw;
+    overflow-x: auto;
+    padding-bottom: 0.42vw;
+  }
+
+  .expertiza-swiper {
+    overflow: hidden;
+    padding: 0 0 2vw 0;
+  }
+
+  .expertiza-swiper .swiper-wrapper {
+    align-items: stretch;
+  }
+
+  .expertiza-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+    box-sizing: border-box;
+  }
+  
+  .swiper-button-prev {
+    display: none;
+  }
+
+  .swiper-button-next {
+    display: none;
+  }
+
+  .swiper-pagination {
+    display: none;
+  }
+
+  .card {
+    &__container {
+      width: 100%;
+      display: grid;
+      grid-template-rows: minmax(4.5vw, auto) 1fr;
+      place-items: stretch;
+      scroll-snap-align: center;
+      align-content: stretch;
+      gap: 1.5vw;
+    }
+
+    &__title {
+      font-size: 1.1vw;
+      font-weight: 500;
+      font-family: "Unbounded";
+      text-align: center;
+      min-height: 4.5vw;
+      color: #d4bfef;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      line-height: 1.2;
+    }
+
+    &__text {
+      margin: 2.08vw 0;
+      color: #fff;
+      font-size: 1.09vw;
+      font-weight: 300;
+      font-family: nunito sans;
+    }
+
+    &__badge {
+      position: absolute;
+      right: -0.6vw;
+      top: -0.6vw;
+      width: 3.8vw;
+      height: 3.8vw;
+      background: #ffffff;
+      color: #1a0930;
+      border-radius: 50%;
+      border: 0.15vw solid #2d1b4e;
+      display: grid;
+      place-items: center;
+      transition: transform 220ms ease, box-shadow 220ms ease;
+      box-shadow:
+        0 0.6vw 1.5vw rgba(0, 0, 0, 0.4),
+        0 0.3vw 0.8vw rgba(45, 27, 78, 0.3);
+      z-index: 3;
+
+      .card__icon {
+        width: 1.4vw;
+        height: 1.4vw;
+        rotate: -25deg;
+      }
+    }
+  }
+
+  .card-expertiza {
+    position: relative;
+    padding: 1.46vw 2.2vw 1.67vw 1.46vw;
+    border-radius: 2.6vw;
+    border-top-right-radius: 0;
+    border: 0.1vw solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.02);
+    width: 88%;
+    min-height: 11.8vw;
+    height: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    backdrop-filter: blur(0.21vw);
+    transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+
+    &:hover {
+      transform: translateY(-0.21vw);
+      border-color: rgba(255, 255, 255, 0.6);
+      box-shadow: 0 0.52vw 1.56vw rgba(0, 0, 0, 0.35);
+    }
+
+    &:hover .card__badge {
+      transform: rotate(-10deg) scale(1.04);
+      box-shadow:
+        0 0.8vw 2vw rgba(0, 0, 0, 0.45),
+        0 0.4vw 1vw rgba(45, 27, 78, 0.35);
+    }
+  }
+}
+
+.promo-form {
+  margin-top: var.$section-space-y-desktop;
+  margin-bottom: var.$section-space-y-desktop;
+  display: flex;
+  padding: 3.13vw;
+  align-items: center;
+  gap: 2.08vw;
+  border-radius: 1.04vw;
+  background: #fff;
+
+  .wpcf7-form-control-wrap {
+    display: block;
+  }
+
+  .wpcf7-form-control-wrap input,
+  .wpcf7-form-control-wrap select {
+    flex: 1;
+    padding: 0.52vw;
+    border: 0;
+    border-radius: 0.42vw;
+    background: #f4f0fb;
+    box-sizing: border-box;
+  }
+
+  .wpcf7-form-control-wrap input:focus,
+  .wpcf7-form-control-wrap select:focus {
+    outline: none;
+    box-shadow: none;
+  }
+
+  .wpcf7-form-control-wrap select {
+    width: 100%;
+    height: 3.13vw;
+    padding: 0.63vw 2.08vw 0.63vw 0.83vw;
+    appearance: none;
+    background: #f4f0fb url("../img/Chevron_Right_MD.svg") no-repeat right 0.63vw center;
+    background-size: 1.25vw;
+  }
+
+  .wpcf7-form-control-wrap input {
+    display: flex;
+    height: 3.13vw;
+    padding: 1.04vw 1.56vw;
+    align-items: center;
+    gap: 0.52vw;
+    color: #8a78a1;
+    font-family: "Nunito Sans";
+    font-size: 0.83vw;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+  }
+
+  .wpcf7-acceptance {
+    label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.26vw;
+    }
+
+    .wpcf7-list-item {
+      margin: 0;
+
+      .wpcf7-list-item-label,
+      a {
+        margin: 0;
+        color: #8a78a1;
+        font-family: "Nunito Sans";
+        font-size: 0.73vw;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%;
+      }
+
+      a {
+        text-decoration: underline;
+      }
+    }
+
+    input {
+      display: inline-block;
+      width: 1.04vw;
+      height: 1.04vw;
+      accent-color: #8a78a1;
+      margin: 0;
+    }
+  }
+}
+
+.promo-form__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.04vw;
+  flex: 1 0 0;
+}
+
+.form_text_title {
+  width: 100%;
+  color: #1a0930;
+  font-family: Unbounded;
+  font-size: 2.08vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%;
+  text-transform: uppercase;
+}
+
+.form_text_description {
+  color: #1a0930;
+  font-family: "Nunito Sans";
+  font-size: 0.94vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 120%;
+}
+
+.promo-form__form {
+  flex: 1;
+  padding: 1.04vw;
+  border-radius: 0.52vw;
+}
+
+.promo-form__row {
+  display: flex;
+  gap: 0.83vw;
+  margin-bottom: 0.83vw;
+  align-items: flex-start;
+
+  p {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1vw;
+  }
+}
+
+.promo-form__checkbox {
+  font-size: 0.63vw;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.42vw;
+  margin-bottom: 0.83vw;
+  cursor: pointer;
+  user-select: none;
+
+  br {
+    display: none;
+  }
+}
+
+.promo-form__checkbox input[type="checkbox"] {
+  display: none;
+}
+
+.promo-form__checkbox .checkmark {
+  width: 1.04vw;
+  height: 1.04vw;
+  border: 0.05vw solid #999;
+  border-radius: 0.16vw;
+  position: absolute;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.promo-form__checkbox input[type="checkbox"]:checked + .checkmark {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 24 24' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M5 2H19C20.6569 2 22 3.34315 22 5V19C22 20.6569 20.6569 22 19 22H5C3.34315 22 2 20.6569 2 19V5C2 3.34315 3.34315 2 5 2ZM10.25 16.63L17.71 8.69C18.0485 8.29761 18.0311 7.71166 17.67 7.34C17.4822 7.15069 17.2266 7.0442 16.96 7.0442C16.6934 7.0442 16.4378 7.15069 16.25 7.34L9.52 14.5L7.76 12.63C7.52305 12.3401 7.14399 12.2068 6.77775 12.2847C6.41151 12.3626 6.11945 12.6385 6.02094 12.9998C5.92244 13.361 6.03399 13.747 6.31 14L8.79 16.63C8.9802 16.8295 9.24434 16.9417 9.52 16.94C9.79566 16.9417 10.0598 16.8295 10.25 16.63Z' fill='%238A78A1'/%3E%3C/svg%3E");
+  background-size: contain;
+  border: none;
+  background-repeat: no-repeat;
+}
+
+.policy_text {
+  color: #8a78a1;
+  font-family: "Nunito Sans";
+  font-size: 0.73vw;
+  margin-left: 1.30vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 160%;
+}
+
+button.promo-form__submit,
+input[type="submit"].promo-form__submit {
+  display: flex;
+  width: 100%;
+  height: 3.13vw;
+  padding: 0.73vw 2.08vw;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  gap: 0.52vw;
+  align-self: stretch;
+  border-radius: 0.42vw;
+  background: linear-gradient(86deg, #6025bf, #8e25bf);
+  background-size: 200% 100%;
+  background-position: right center;
+  color: #fff;
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 0.83vw;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0.04vw;
+  text-transform: uppercase;
+  transition: background-position 4s ease, transform 0.3s ease;
+  z-index: 1;
+  position: relative;
+  white-space: normal;
+}
+
+button.promo-form__submit:hover,
+input[type="submit"].promo-form__submit:hover {
+  background-position: left center;
+}
+
+.policy_button {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.83vw;
+}
+
+.policy_button_blur {
+  position: absolute;
+  z-index: 0;
+  display: flex;
+  width: 100%;
+  padding: 0 1.04vw;
+  top: 2.08vw;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.52vw;
+  transition: transform 0.4s ease;
+}
+
+.policy_button:hover .policy_button_blur {
+  transform: translateY(-0.52vw);
+}
+
+.case_button_blur {
+  height: 2.08vw;
+  align-self: stretch;
+  border-radius: 0.52vw;
+  background: rgba(26, 9, 48, 0.5);
+  filter: blur(1.04vw);
+}
+
+@media (max-width: 768px) {
+  .expertiza {
+    padding: var.$section-space-y-mobile 0;
+
+    &__title {
+      font-size: var.$section-title-mobile;
+      margin-bottom: 6vw;
+      text-align: center;
+    }
+
+    .slider-hint {
+      display: flex;
+      margin-bottom: 4vw;
+      font-size: 3vw;
+
+      svg path {
+        fill: #fff;
+      }
+    }
+
+    .container-expertiza {
+      padding: 0 5vw;
+    }
+
+    .expertiza-swiper {
+      padding-bottom: 6vw;
+    }
+
+    .card__container {
+      grid-template-rows: minmax(12vw, auto) 1fr;
+      gap: 4vw;
+    }
+
+    .card__title {
+      font-size: 4vw;
+      min-height: 12vw;
+      color: #d4bfef;
+    }
+
+    .card__text {
+      font-size: 3.6vw;
+      margin: 4vw 0;
+    }
+
+    .card__badge {
+      right: -1.45vw;
+      top: -3vw;
+      width: 12vw;
+      height: 12vw;
+      border-width: 0.7vw;
+
+      .card__icon {
+        width: 4vw;
+        height: 4vw;
+      }
+    }
+
+    .card-expertiza {
+      padding: 5vw;
+      border-radius: 6vw;
+      border-top-right-radius: 0;
+      min-height: 46vw;
+      height: auto;
+    }
+  }
+
+  .promo-form {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 5vw 4vw;
+    gap: 5vw;
+    border-radius: 4vw;
+    margin-top: var.$section-space-y-mobile;
+    margin-bottom: var.$section-space-y-mobile;
+    box-sizing: border-box;
+  }
+
+  .promo-form__text {
+    gap: 3vw;
+    width: 100%;
+  }
+
+  .form_text_title {
+    font-size: clamp(4.5vw, 5.5vw, 6vw);
+    line-height: 1.25;
+    text-align: left;
+    word-wrap: break-word;
+  }
+
+  .form_text_description {
+    font-size: 3.8vw;
+    line-height: 1.4;
+  }
+
+  .promo-form__form {
+    padding: 0;
+    border-radius: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .promo-form__row {
+    flex-direction: column;
+    gap: 3vw;
+    margin-bottom: 4vw;
+    width: 100%;
+
+    p {
+      display: flex;
+      flex-direction: column;
+      gap: 3vw;
+      width: 100%;
+    }
+  }
+
+  .promo-form .wpcf7-form-control-wrap {
+    width: 100%;
+    display: block;
+  }
+
+  .promo-form .wpcf7-form-control-wrap input,
+  .promo-form .wpcf7-form-control-wrap select {
+    width: 100%;
+    max-width: 100%;
+    padding: 4vw 4.5vw;
+    border-radius: 2.5vw;
+    box-sizing: border-box;
+    min-height: 48px;
+  }
+
+  .promo-form .wpcf7-form-control-wrap input {
+    height: auto;
+    min-height: 48px;
+    padding: 4vw 4.5vw;
+    font-size: 4vw;
+  }
+
+  .promo-form .wpcf7-form-control-wrap select {
+    height: auto;
+    min-height: 48px;
+    padding: 4vw 12vw 4vw 4.5vw;
+    background-position: right 4vw center;
+    background-size: 5vw;
+  }
+
+  .promo-form .wpcf7-acceptance {
+    margin-bottom: 4vw;
+  }
+
+  .promo-form .wpcf7-acceptance label {
+    display: flex;
+    align-items: flex-start;
+    gap: 3vw;
+    cursor: pointer;
+    min-height: 24px;
+  }
+
+  .promo-form .wpcf7-acceptance input[type="checkbox"] {
+    width: 5vw;
+    min-width: 24px;
+    height: 5vw;
+    min-height: 24px;
+    margin: 0;
+    margin-top: 0.5vw;
+    flex-shrink: 0;
+    accent-color: #8a78a1;
+  }
+
+  .promo-form .wpcf7-acceptance .wpcf7-list-item .wpcf7-list-item-label,
+  .promo-form .wpcf7-acceptance .wpcf7-list-item a {
+    font-size: 3.2vw;
+    line-height: 1.5;
+    color: #1a0930;
+  }
+
+  .promo-form .wpcf7-acceptance .wpcf7-list-item a {
+    text-decoration: underline;
+    color: #6025bf;
+  }
+
+  .promo-form__checkbox {
+    font-size: 3.2vw;
+    gap: 3vw;
+    margin-bottom: 4vw;
+  }
+
+  .promo-form__checkbox .checkmark {
+    width: 5vw;
+    height: 5vw;
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 1vw;
+  }
+
+  .policy_text {
+    font-size: 3.2vw;
+    margin-left: 0;
+    line-height: 1.5;
+  }
+
+  .policy_button {
+    margin-top: 2vw;
+    width: 100%;
+  }
+
+  .policy_button p {
+    width: 100%;
+    margin: 0;
+  }
+
+  button.promo-form__submit,
+  input[type="submit"].promo-form__submit {
+    width: 100%;
+    height: auto;
+    min-height: 52px;
+    padding: 4vw 5vw;
+    border-radius: 2.5vw;
+    font-size: 3.6vw;
+    letter-spacing: 0.1vw;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .policy_button_blur {
+    padding: 0 4vw;
+    top: 8vw;
+    gap: 3vw;
+  }
+
+  .case_button_blur {
+    height: 8vw;
+    border-radius: 2vw;
+    filter: blur(5vw);
+  }
+}

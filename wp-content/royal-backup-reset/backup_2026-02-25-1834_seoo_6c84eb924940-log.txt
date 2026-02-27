@@ -1,0 +1,51 @@
+0000.000 (0) Royal Backup & Reset: Backup started
+0000.000 (0) WordPress version: 6.9.1
+0000.000 (0) Site: seo-o (http://localhost:10018)
+0000.000 (0) Backup directory: /home/igor/Local Sites/seo-o/app/public/wp-content/royal-backup-reset
+0000.003 (0) Backup run: resumption=0, nonce=6c84eb924940, file_nonce=6c84eb924940 begun at=1772044485 (1s ago)
+0000.003 (0) Scheduling resumption (1) after 120 seconds in case this run gets aborted
+0000.009 (0) Backup config: db=true, files=false, wpcore=false
+0000.012 (0) Starting database export
+0000.077 (0) Table wp_options: 183 rows in 0.06 seconds
+0000.090 (0) Table wp_options: finishing file(s) (2)
+0000.100 (0) Table wp_users: 1 rows in 0.00 seconds
+0000.106 (0) Table wp_users: finishing file(s) (2)
+0000.113 (0) Table wp_usermeta: 22 rows in 0.00 seconds
+0000.120 (0) Table wp_usermeta: finishing file(s) (2)
+0000.126 (0) Table wp_commentmeta: 0 rows in 0.00 seconds
+0000.134 (0) Table wp_commentmeta: finishing file(s) (2)
+0000.142 (0) Table wp_comments: 1 rows in 0.00 seconds
+0000.148 (0) Table wp_comments: finishing file(s) (2)
+0000.155 (0) Table wp_links: 0 rows in 0.00 seconds
+0000.162 (0) Table wp_links: finishing file(s) (2)
+0000.167 (0) Table wp_postmeta: 36 rows in 0.00 seconds
+0000.175 (0) Table wp_postmeta: finishing file(s) (2)
+0000.196 (0) Table wp_posts: 40 rows in 0.02 seconds
+0000.202 (0) Table wp_posts: finishing file(s) (2)
+0000.208 (0) Table wp_term_relationships: 2 rows in 0.00 seconds
+0000.215 (0) Table wp_term_relationships: finishing file(s) (2)
+0000.224 (0) Table wp_term_taxonomy: 2 rows in 0.00 seconds
+0000.229 (0) Table wp_term_taxonomy: finishing file(s) (2)
+0000.237 (0) Table wp_termmeta: 0 rows in 0.00 seconds
+0000.240 (0) Table wp_termmeta: finishing file(s) (2)
+0000.246 (0) Table wp_terms: 2 rows in 0.00 seconds
+0000.251 (0) Table wp_terms: finishing file(s) (2)
+0000.258 (0) Table wp_pmxi_files: 0 rows in 0.00 seconds
+0000.264 (0) Table wp_pmxi_files: finishing file(s) (2)
+0000.269 (0) Table wp_pmxi_hash: 0 rows in 0.00 seconds
+0000.275 (0) Table wp_pmxi_hash: finishing file(s) (2)
+0000.280 (0) Table wp_pmxi_history: 0 rows in 0.00 seconds
+0000.288 (0) Table wp_pmxi_history: finishing file(s) (2)
+0000.293 (0) Table wp_pmxi_images: 0 rows in 0.00 seconds
+0000.302 (0) Table wp_pmxi_images: finishing file(s) (2)
+0000.311 (0) Table wp_pmxi_imports: 0 rows in 0.00 seconds
+0000.319 (0) Table wp_pmxi_imports: finishing file(s) (2)
+0000.326 (0) Table wp_pmxi_posts: 0 rows in 0.00 seconds
+0000.334 (0) Table wp_pmxi_posts: finishing file(s) (2)
+0000.341 (0) Table wp_pmxi_templates: 0 rows in 0.00 seconds
+0000.348 (0) Table wp_pmxi_templates: finishing file(s) (2)
+0000.351 (0) backup_2026-02-25-1834_seoo_6c84eb924940-db.gz: finished writing out complete database file (274.1 KB)
+0000.363 (0) Database backup completed: backup_2026-02-25-1834_seoo_6c84eb924940-db.gz
+0000.374 (0) Backup complete - nonce: 6c84eb924940
+0000.382 (0) Saved backup to history
+0000.385 (0) Backup finished - cleared scheduled resumptions

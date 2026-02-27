@@ -1,0 +1,56 @@
+@use "../variables" as var;
+
+.client_info_block {
+  padding: 3.65vw 4.27vw;
+  margin: 5.21vw 0;
+  background: var.$purple-bright;
+  border-radius: 1.56vw;
+  display: flex;
+  flex-direction: column;
+  gap: 4.17vw;
+
+  .client_info_section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.56vw;
+
+    .client_info_title {
+      color: var.$white;
+      font-family: Unbounded;
+      font-size: 1.67vw;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+
+    .client_info_text {
+      color: var.$white;
+      font-family: "Nunito Sans";
+      font-size: 1.04vw;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .client_info_block {
+    padding: 6vw 5vw;
+    margin: 15vw 0;
+    border-radius: 4vw;
+    gap: 8vw;
+
+    .client_info_section {
+      gap: 4vw;
+
+      .client_info_title {
+        font-size: 4.5vw;
+      }
+
+      .client_info_text {
+        font-size: 3.5vw;
+      }
+    }
+  }
+}

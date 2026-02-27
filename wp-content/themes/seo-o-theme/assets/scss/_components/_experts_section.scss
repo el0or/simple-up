@@ -1,0 +1,189 @@
+@use "../variables" as var;
+
+.team-experts {
+  padding: var.$section-space-y-desktop 0;
+
+  &__title {
+    font-size: var.$section-title-desktop;
+    font-weight: 400;
+    margin-bottom: 1.56vw;
+    color: #fff;
+    font-family: "Unbounded";
+  }
+
+  .case_page_description {
+    font-family: "Unbounded";
+    font-size: 1.2vw;
+    font-weight: 400;
+    margin-bottom: 2vw;
+  }
+
+  &__carousel {
+    display: flex;
+    align-items: center;
+    gap: 1.04vw;
+    position: relative;
+    max-width: var(--maxw);
+    margin: 0 auto;
+  }
+
+  .experts-swiper {
+    flex: 1 1 auto;
+    overflow: hidden;
+    padding: 0.52vw 0;
+  }
+
+  .experts-swiper .swiper-wrapper {
+    align-items: stretch;
+  }
+
+  .experts-swiper .swiper-slide {
+    height: auto;
+    display: flex;
+  }
+
+  .expert-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .expert-avatar {
+    margin-bottom: 1.04vw;
+  }
+
+  .avatar-placeholder {
+    width: 13.02vw;
+    height: 13.02vw;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .avatar-placeholder::after {
+    content: "";
+    width: 3.13vw;
+    height: 4.17vw;
+    background: rgba(0, 0, 0, 0.65);
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: absolute;
+    top: 1.04vw;
+  }
+
+  .expert-name {
+    font-size: 1.25vw;
+    font-weight: 400;
+    color: #fff;
+    margin: 0 0 0.42vw 0;
+    font-family: "Unbounded";
+  }
+
+  .expert-description {
+    font-size: 0.83vw;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+    font-family: "Nunito Sans";
+    line-height: 1.4;
+  }
+
+  .carousel-btn {
+    background: transparent;
+    border: 0;
+    color: #fff;
+    font-size: 5.73vw;
+    font-weight: 100;
+    cursor: pointer;
+    padding: 0.63vw;
+    z-index: 10;
+    flex: 0 0 auto;
+    border-radius: 0.42vw;
+    backdrop-filter: blur(0.10vw);
+    transition: opacity 0.2s ease;
+    width: 2.5vw;
+    height: 2.5vw;
+    min-width: 24px;
+    min-height: 24px;
+
+    &::after {
+      display: none;
+    }
+
+    &--prev {
+      background: url("../img/arrow-double-left.svg") center / contain no-repeat;
+    }
+
+    &--next {
+      background: url("../img/arrow-double-right.svg") center / contain no-repeat;
+    }
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    &.swiper-button-disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+  }
+
+  .team-garanty {
+    background: #1a0434;
+    padding: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-experts {
+    padding: var.$section-space-y-mobile 0;
+
+    &__title {
+      font-size: var.$section-title-mobile;
+      margin-bottom: 4vw;
+      text-align: center;
+      text-align: center;
+    }
+
+    .case_page_description {
+      font-size: 3.2vw;
+      margin-bottom: 6vw;
+      text-align: center;
+    }
+
+    &__carousel {
+      gap: 3vw;
+    }
+
+    .experts-swiper {
+      padding: 2vw 0;
+    }
+
+    .avatar-placeholder {
+      width: 28vw;
+      height: 28vw;
+    }
+
+    .avatar-placeholder::after {
+      width: 12vw;
+      height: 16vw;
+      top: 4vw;
+    }
+
+    .expert-avatar {
+      margin-bottom: 5vw;
+    }
+
+    .expert-name {
+      font-size: 5vw;
+      margin-bottom: 2.5vw;
+    }
+
+    .expert-description {
+      font-size: 4vw;
+    }
+  }
+}

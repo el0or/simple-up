@@ -1,0 +1,153 @@
+@use "../variables" as var;
+
+.seo_process_section {
+  margin: 5.21vw 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3.65vw;
+
+  .seo_process_title {
+    color: var.$white;
+    font-family: Unbounded;
+    font-size: 2.34vw;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+
+  .seo_process_content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4.17vw;
+    align-items: start;
+  }
+
+  .seo_process_image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .seo_process_steps {
+    display: flex;
+    flex-direction: column;
+    gap: 2.08vw;
+  }
+
+  .seo_process_step {
+    display: flex;
+    flex-direction: column;
+    gap: 1.04vw;
+
+    .seo_process_step_number_title {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 0.78vw;
+
+      .seo_process_step_number {
+        color: var.$purple-bright;
+        font-family: Unbounded;
+        font-size: 1.67vw;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-right: 0.78vw;
+        flex-shrink: 0;
+      }
+
+      .seo_process_step_title {
+        color: var.$white;
+        font-family: Unbounded;
+        font-size: 1.46vw;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.52vw;
+      list-style: none;
+      padding: 0 0.7vw 0;
+      margin: 0;
+
+      li {
+        color: var.$white;
+        font-family: "Nunito Sans";
+        font-size: 1.04vw;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.5;
+        padding-left: 1.56vw;
+        position: relative;
+
+        &::before {
+          content: "•";
+          position: absolute;
+          left: 0;
+          color: var.$purple-bright;
+          font-size: 1.25vw;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .seo_process_section {
+    margin: 15vw 0;
+    gap: 8vw;
+
+    .seo_process_title {
+      font-size: 6vw;
+    }
+
+    .seo_process_content {
+      grid-template-columns: 1fr;
+      gap: 8vw;
+    }
+
+    .seo_process_image {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .seo_process_steps {
+      gap: 6vw;
+    }
+
+    .seo_process_step {
+      gap: 3vw;
+
+      .seo_process_step_number_title {
+        flex-direction: row;
+        padding: 2vw;
+        margin-bottom: 3vw;
+
+        .seo_process_step_number {
+          font-size: 5vw;
+          margin-right: 2vw;
+        }
+
+        .seo_process_step_title {
+          font-size: 4.5vw;
+        }
+      }
+
+      ul {
+        gap: 2vw;
+
+        li {
+          font-size: 3.5vw;
+          padding-left: 5vw;
+
+          &::before {
+            font-size: 4vw;
+          }
+        }
+      }
+    }
+  }
+}

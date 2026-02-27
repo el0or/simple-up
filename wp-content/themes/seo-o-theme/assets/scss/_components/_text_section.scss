@@ -1,0 +1,63 @@
+@use "../variables" as var;
+
+.text-block {
+    background: #511c96;
+    padding-top: var.$section-space-y-desktop;
+    padding-bottom: var.$section-space-y-desktop;
+
+    ._container {
+        .text-block__title {
+            font-size: var.$section-title-desktop;
+            font-family: "Unbounded";
+            margin-bottom: 2vw;
+        }
+    
+        .text-block__text {
+            font-size: 1.4vw;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding-top: var.$section-space-y-mobile;
+        padding-bottom: var.$section-space-y-mobile;
+        
+        .text-block__title {
+            font-size: var.$section-title-mobile;
+        }
+
+        .text-block__text {
+            font-size: 4vw;
+        }
+    }
+}
+
+.text-block_bg_low {
+    background: linear-gradient(180deg, #1a0930 0%, #511c96 100%);;
+    padding-top: var.$section-space-y-desktop;
+    padding-bottom: var.$section-space-y-desktop;
+
+    ._container {
+        .text-block__title {
+            font-size: var.$section-title-desktop;
+            font-family: "Unbounded";
+            margin-bottom: 2vw;
+        }
+    
+        .text-block__text {
+            font-size: 1.4vw;
+        }
+    }
+
+    @media (max-width: 768px) {
+        padding-top: var.$section-space-y-mobile;
+        padding-bottom: var.$section-space-y-mobile;
+        
+        .text-block__title {
+            font-size: var.$section-title-mobile;
+        }
+
+        .text-block__text {
+            font-size: 4vw;
+        }
+    }
+}

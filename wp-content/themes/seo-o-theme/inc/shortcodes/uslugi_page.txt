@@ -1,0 +1,53 @@
+[services_page]
+[services_page_title]УСЛУГИ[/services_page_title]
+[services_page_grid]
+[service_card]
+[service_card_title]СТАРТ (сайт-хаб)[/service_card_title]
+[service_card_price]От 200 000 до 350 000 ₽/месяц[/service_card_price]
+[service_card_description]
+<p>Проектируем сайт как полноценный маркетинговый инструмент.</p>
+<p>Выстраиваем структуру под воронку, источники трафика и сценарии принятия решения.</p>
+<p><strong>Результат:</strong> сайт, который стабильно конвертирует трафик в заявки и готов к масштабированию.</p>
+[/service_card_description]
+[service_card_buttons]
+[service_button href="#consult"]Получить консультацию[/service_button]
+[service_button_row]
+[service_button href="#cases"]Кейсы[/service_button]
+[service_button href="#get"]Получить[/service_button]
+[/service_button_row]
+[/service_card_buttons]
+[/service_card]
+[service_card]
+[service_card_title]SEO Performance[/service_card_title]
+[service_card_price]От 80 000 до 200 000 ₽/месяц[/service_card_price]
+[service_card_description]
+<p>25+ заявок в месяц из SEO.</p>
+<p>Оптимизируем коммерческие страницы, контент и воронку.</p>
+<p><strong>Результат:</strong> увеличение целевых заявок, рост конверсии и управляемая стоимость привлечения клиента.</p>
+[/service_card_description]
+[service_card_buttons]
+[service_button href="#consult"]Получить консультацию[/service_button]
+[service_button_row]
+[service_button href="#cases"]Кейсы[/service_button]
+[service_button href="#get"]Получить[/service_button]
+[/service_button_row]
+[/service_card_buttons]
+[/service_card]
+[service_card]
+[service_card_title]Комплексная экосистема Яндекс[/service_card_title]
+[service_card_price]От 120 000 до 250 000 ₽/месяц[/service_card_price]
+[service_card_description]
+<p>65% вашей аудитории ищут в Яндексе.</p>
+<p>Объединяем Карты, Поиск, Директ, Товары и отзывы в единую систему привлечения клиентов.</p>
+<p><strong>Результат:</strong> стабильный поток заявок и полный контроль эффективности.</p>
+[/service_card_description]
+[service_card_buttons]
+[service_button href="#consult"]Получить консультацию[/service_button]
+[service_button_row]
+[service_button href="#cases"]Кейсы[/service_button]
+[service_button href="#get"]Получить[/service_button]
+[/service_button_row]
+[/service_card_buttons]
+[/service_card]
+[/services_page_grid]
+[/services_page]

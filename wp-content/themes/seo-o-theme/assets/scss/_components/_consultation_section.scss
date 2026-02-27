@@ -1,0 +1,148 @@
+@use "../variables" as var;
+
+.uslugi_contact {
+  .contact_block {
+    padding: 2.4vw 4.27vw;
+    display: flex;
+    margin: 5.21vw 0 2.6vw 0;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 100%;
+    border-radius: 1.56vw;
+    border: 0.05vw solid #8e25bf;
+    background: #1a0930;
+    gap: 2.5vw;
+
+    .contact_text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.99vw;
+      .contact_title {
+        color: var.$white;
+        text-align: center;
+        font-family: Unbounded;
+        font-size: 1.67vw;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+      .contact_description {
+        color: var.$white;
+        text-align: center;
+        font-family: Unbounded;
+        font-size: 1.25vw;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+    }
+    .contact_button_uslugi {
+      margin: 2vw auto 0 auto;
+      position: relative; // чтобы псевдоэлемент позиционировался относительно блока
+      
+      .services_button {
+        cursor: pointer;
+        justify-content: center;
+        margin: 0 auto;
+        max-width: 30.47vw;
+        height: auto;
+        border-radius: 1.04vw;
+        background: linear-gradient(90deg, #6025bf 0%, #8e25bf 100%);
+        background-size: 200% 100%;
+        background-position: right center;
+        padding: 1.35vw 1.93vw;
+        transition: background-position 2s linear;
+        position: relative;
+        z-index: 2; // кнопка выше блира
+    
+        .button_text {
+          color: var.$white;
+          text-align: center;
+          white-space: nowrap;
+          font-family: Unbounded;
+          font-size: 1.38vw;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+    
+        // сам "блюр" под кнопкой
+        &::after {
+          content: "";
+          position: absolute;
+          left: 50%;
+          bottom: -0.78vw; // немного ниже кнопки
+          transform: translateX(-50%);
+          width: 90%;
+          height: 2.86vw;
+          border-radius: 0.52vw;
+          background: linear-gradient(
+            86deg,
+            rgba(96, 37, 191, 0.7) 0%,
+            rgba(142, 37, 191, 0.7) 100%
+          );
+          filter: blur(1.04vw);
+          z-index: -1; // по умолчанию под кнопкой
+          transition: all 0.5s ease;
+        }
+      }
+      
+      .services_button:hover::after {
+        bottom: 0; // при наведении "поднимаем" блюр под кнопку
+        filter: blur(0.78vw); // можно чуть уменьшить
+        opacity: 0.7; // по желанию
+      }
+      
+      .services_button:hover {
+        background-position: left center;
+      }
+    }      
+  }
+}
+
+@media (max-width: 768px) {
+  .uslugi_contact {
+    .contact_block {
+      padding: 6vw 5vw;
+      margin: 15vw 0 8vw 0;
+      border-radius: 4vw;
+      border-width: 0.3vw;
+      gap: 6vw;
+
+      .contact_text {
+        gap: 3vw;
+        .contact_title {
+          font-size: 5.5vw;
+        }
+        .contact_description {
+          font-size: 4vw;
+        }
+      }
+
+      .contact_button_uslugi {
+        margin: 8vw auto 0 auto;
+
+        .services_button {
+          max-width: 85%;
+          border-radius: 3vw;
+          padding: 3.5vw 5vw;
+
+          .button_text {
+            font-size: 3vw;
+          }
+
+          &::after {
+            bottom: -2vw;
+            height: 8vw;
+            border-radius: 2vw;
+            filter: blur(3vw);
+          }
+        }
+
+        .services_button:hover::after {
+          filter: blur(2.5vw);
+        }
+      }
+    }
+  }
+}

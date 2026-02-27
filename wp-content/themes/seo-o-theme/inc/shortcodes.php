@@ -1,4 +1,3 @@
-
 <?php
 if ( ! defined('ABSPATH') ) { exit; }
 
@@ -24,3 +23,31 @@ add_shortcode('seo-o_info', function ($atts = [], $content = null) {
   </div>
   <?php return ob_get_clean();
 });
+
+function br_clean($content) {
+    $content = do_shortcode($content);
+    $content = preg_replace('/<br\s*\/?>/i', '', $content);
+    return trim($content);
+}
+
+require_once get_template_directory() . '/inc/shortcodes/main_banner.php';
+require_once get_template_directory() . '/inc/shortcodes/problems_section.php';
+require_once get_template_directory() . '/inc/shortcodes/solutions_section.php';
+require_once get_template_directory() . '/inc/shortcodes/expertiza_section.php';
+require_once get_template_directory() . '/inc/shortcodes/cases_section.php';
+require_once get_template_directory() . '/inc/shortcodes/feedback_section.php';
+require_once get_template_directory() . '/inc/shortcodes/service_section.php';
+require_once get_template_directory() . '/inc/shortcodes/about_section.php';
+require_once get_template_directory() . '/inc/shortcodes/experts_section.php';
+require_once get_template_directory() . '/inc/shortcodes/guarantees_section.php';
+require_once get_template_directory() . '/inc/shortcodes/services_page.php';
+require_once get_template_directory() . '/inc/shortcodes/factors_section.php';
+require_once get_template_directory() . '/inc/shortcodes/status_section.php';
+require_once get_template_directory() . '/inc/shortcodes/consultation_section.php';
+require_once get_template_directory() . '/inc/shortcodes/client_info_section.php';
+require_once get_template_directory() . '/inc/shortcodes/solution_section.php';
+require_once get_template_directory() . '/inc/shortcodes/results_section.php';
+require_once get_template_directory() . '/inc/shortcodes/position_growth_section.php';
+require_once get_template_directory() . '/inc/shortcodes/client_testimonial_section.php';
+require_once get_template_directory() . '/inc/shortcodes/seo_process_section.php';
+require_once get_template_directory() . '/inc/shortcodes/text_section.php';

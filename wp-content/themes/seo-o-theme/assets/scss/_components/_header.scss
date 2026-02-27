@@ -1,0 +1,543 @@
+.header {
+  background:#1a0930;
+  font-family: "Nunito Sans", sans-serif;
+  border-bottom: 1px rgba(255, 255, 255, 0.06);
+
+  @media (min-width: 769px) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+  }
+
+  .header__hr {
+    border: none;
+    border-top: 1px solid #3f3354;
+    margin: 2px;
+  }
+
+  .header__container {
+    max-width: none;
+    padding: 0 3.2vw;
+  }
+
+  .header_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 4.4vw;
+    gap: 1.4vw;
+  }
+
+  .header__burger {
+    display: none;
+  }
+
+  .header__logo {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+
+    .logo_text {
+      display: flex;
+      align-items: center;
+
+      img {
+        display: block;
+        width: 10.8vw;
+        height: auto;
+      }
+    }
+  }
+
+  // Стили для десктопного меню (только внутри xs-hide)
+  .xs-hide .header__menu.menu {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+    position: static;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    padding: 0;
+    width: auto;
+    height: auto;
+    flex-direction: row;
+
+    .menu__list {
+      display: flex;
+      align-items: center;
+      gap: 2.4vw;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      flex-direction: row;
+      overflow: visible;
+
+      .menu__item {
+        margin: 0;
+        padding: 0;
+        position: relative;
+
+        .menu__link,
+        a {
+          color: rgba(255, 255, 255, 0.86);
+          text-decoration: none;
+          font-size: 0.9vw;
+          line-height: 1.1vw;
+          letter-spacing: 0.02vw;
+          transition: opacity 0.2s ease;
+          display: flex;
+          align-items: center;
+          gap: 0.3vw;
+
+          &:hover {
+            opacity: 1;
+          }
+        }
+
+        // Dropdown arrow indicator
+        &.menu-item-has-children > a::after {
+          content: "▼";
+          font-size: 0.6vw;
+          margin-left: 0.3vw;
+          opacity: 0.7;
+        }
+
+        // Подменю второго уровня при наведении
+        .sub-menu {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 50%;
+          transform: translateX(-50%);
+          margin-top: 0;
+          min-width: 12vw;
+          padding: 0.8vw 0;
+          background: rgba(26, 9, 48, 0.98);
+          border: 1px solid rgba(255, 255, 255, 0.12);
+          border-radius: 0.5vw;
+          list-style: none;
+          z-index: 1001;
+          box-shadow: 0 0.5vw 1.5vw rgba(0, 0, 0, 0.3);
+
+          /* невидимый мостик — подменю не исчезает при движении мыши */
+          &::before {
+            content: "";
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            right: 0;
+            height: 0.6vw;
+          }
+
+          .menu__item {
+            margin: 0;
+            padding: 0;
+
+            a {
+              display: block;
+              padding: 0.5vw 1.2vw;
+              font-size: 0.85vw;
+              white-space: nowrap;
+
+              &:hover {
+                background: rgba(255, 255, 255, 0.08);
+              }
+            }
+          }
+
+          .sub-menu {
+            left: 100%;
+            top: 0;
+            transform: translateX(0);
+            margin-top: 0;
+            margin-left: 0.2vw;
+          }
+        }
+
+        &:hover > .sub-menu {
+          display: block;
+        }
+      }
+    }
+  }
+
+  .header__hrVert {
+    width: 0.1vw;
+    height: 4.77vw;
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 2vw;
+  }
+
+  .header__contact {
+    display: flex;
+    align-items: center;
+    gap: 0.9vw;
+
+    .header__contact_telefon {
+      a {
+        color: rgba(255, 255, 255, 0.92);
+        text-decoration: none;
+        font-size: 1vw;
+        line-height: 1.2vw;
+        font-weight: 500;
+        white-space: nowrap;
+
+        &:hover {
+          opacity: 0.9;
+        }
+      }
+    }
+
+    .header__brands_wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.6vw;
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.6vw;
+        height: 2.6vw;
+        border-radius: 0.5vw;
+        background: transparent;
+        transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+
+        &:hover {
+          transform: translateY(-0.08vw);
+          background: rgba(255, 255, 255, 0.09);
+          border-color: rgba(255, 255, 255, 0.22);
+        }
+
+        img {
+          width: 2.45vw;
+          height: 2.45vw;
+          object-fit: contain;
+          display: block;
+        }
+      }
+    }
+
+    .header__contact_telefon-mob,
+    .header__contact_wa-mob {
+      display: none;
+    }
+  }
+
+  .xs-show {
+    display: none;
+  }
+  .xs-hide {
+    display: block;
+  }
+
+  // Скрываем мобильное меню на десктопе (то, что содержит menu__header)
+  // Используем более специфичный селектор, чтобы не затронуть десктопное меню
+  // Это правило применяется только на десктопе (вне медиа-запроса)
+  .header__menu.menu:has(.menu__header) {
+    display: none !important;
+  }
+}
+
+.header {
+  @media (max-width: 768px) {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    transition: transform 0.3s ease;
+
+    &.header--hidden {
+      transform: translateY(-100%);
+    }
+
+    .xs-hide {
+      display: none !important;
+    }
+
+    .xs-show {
+      display: block !important;
+    }
+
+    .header__container {
+      width: 100vw;
+      max-width: none;
+      padding: 0 5vw;
+      position: relative;
+      z-index: 50;
+    }
+
+    .header_wrapper {
+      height: 18vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4vw;
+    }
+
+    .header__burger {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 10vw;
+      height: 10vw;
+      position: relative;
+      cursor: pointer;
+
+      span,
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        width: 7.5vw;
+        height: 0.5vw;
+        background: rgba(255, 255, 255, 0.9);
+        border-radius: 2vw;
+        transition: transform 0.25s ease, top 0.25s ease, opacity 0.2s ease;
+      }
+
+      span {
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      &::before {
+        top: 3vw;
+      }
+
+      &::after {
+        top: 7vw;
+      }
+    }
+
+    &.is-open {
+      .header__burger {
+        span {
+          opacity: 0;
+        }
+        &::before {
+          top: 50%;
+          transform: translateY(-50%) rotate(45deg);
+        }
+        &::after {
+          top: 50%;
+          transform: translateY(-50%) rotate(-45deg);
+        }
+      }
+    }
+
+    .header__logo {
+      display: flex;
+      align-items: center;
+
+      .logo_text img {
+        width: 34vw;
+        height: auto;
+        display: block;
+      }
+    }
+
+    .header__hrVert {
+      display: none;
+    }
+
+    .header__contact {
+      display: flex;
+      align-items: center;
+      gap: 3vw;
+
+      .header__contact_telefon {
+        display: none !important;
+      }
+
+      .header__contact_telefon-mob,
+      .header__contact_wa-mob,
+      .header_contact_href,
+      .fbTelegaIcon {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .header__brands_wrap {
+        display: flex !important;
+        align-items: center;
+        gap: 0 !important;
+        margin: 0 !important;
+
+        a {
+          width: 14vw;
+          height: 14vw;
+          border-radius: 0.5vw;
+          background: transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          img {
+            width: 9vw;
+            height: 9vw;
+            display: block;
+          }
+        }
+      }
+    }
+
+    // Стили для мобильного меню (с menu__header)
+    .header__menu.menu:has(.menu__header) {
+      // Показываем мобильное меню только на мобильных устройствах
+      display: flex !important;
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 40;
+
+      transform: translateY(-110%);
+      opacity: 0;
+      pointer-events: none;
+
+      background: rgba(20, 6, 34, 0.92);
+      backdrop-filter: blur(1.6vw);
+      -webkit-backdrop-filter: blur(1.6vw);
+
+      transition: transform 0.35s ease, opacity 0.25s ease;
+
+      flex-direction: column;
+
+      .menu__header {
+        display: none;
+        padding: 5vw 5vw 0 5vw;
+
+        .menu__close {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 10vw;
+          height: 10vw;
+          position: relative;
+          cursor: pointer;
+
+          span,
+          &::before,
+          &::after {
+            content: "";
+            position: absolute;
+            width: 7.5vw;
+            height: 0.5vw;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 2vw;
+            transition: transform 0.25s ease, top 0.25s ease, opacity 0.2s ease;
+          }
+
+          span {
+            opacity: 0;
+          }
+
+          &::before {
+            top: 50%;
+            transform: translateY(-50%) rotate(45deg);
+          }
+
+          &::after {
+            top: 50%;
+            transform: translateY(-50%) rotate(-45deg);
+          }
+        }
+
+        .header__logo {
+          .logo_text img {
+            width: 34vw;
+            height: auto;
+            display: block;
+          }
+        }
+
+        .header__contact {
+          .header__brands_wrap {
+            gap: 0 !important;
+          }
+        }
+      }
+
+      .menu__list {
+        list-style: none;
+        margin: 0;
+        padding: 27vw 6vw 8vw;
+        flex: 1;
+        overflow-y: auto;
+
+        display: flex;
+        flex-direction: column;
+        gap: 5vw;
+
+        .menu__item {
+          margin: 0;
+          padding: 0;
+
+          > a {
+            color: rgba(255, 255, 255, 0.92);
+            text-decoration: none;
+            font-size: 5.2vw;
+            line-height: 6.2vw;
+            letter-spacing: 0.08vw;
+            font-weight: 500;
+            display: inline-block;
+            padding: 1vw 0;
+          }
+
+          /* Стрелка для пунктов с выпадающим подменю */
+          &.menu-item-has-children > a::after {
+            content: "▼";
+            font-size: 3.5vw;
+            margin-left: 1.5vw;
+            opacity: 0.8;
+            transition: transform 0.2s ease;
+          }
+
+          &.submenu-open > a::after {
+            transform: rotate(180deg);
+          }
+
+          /* Подменю скрыто по умолчанию, показывается по клику */
+          .sub-menu {
+            display: none;
+            list-style: none;
+            margin: 0;
+            padding: 0 0 0 4vw;
+            margin-top: 1vw;
+
+            .menu__item a {
+              font-size: 4.2vw;
+              opacity: 0.9;
+            }
+          }
+
+          &.submenu-open .sub-menu {
+            display: block;
+          }
+        }
+      }
+    }
+
+    &.is-open {
+      .header__menu.menu {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+    }
+  }
+}
+
+body.menu-lock {
+  overflow: hidden;
+}
