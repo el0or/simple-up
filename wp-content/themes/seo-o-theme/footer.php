@@ -17,7 +17,7 @@
             <div class="footer_tel-list">
               <div class="footer-contact__tel">
                 <div class="footer_phone">
-                  <p class="footer_text">© 2018–2025. Веб студия «Simple-Up» Все права защищены</p>
+                  <p class="footer_text">© 2018–2026. Веб студия «Simple-Up» Все права защищены</p>
                 </div>
               </div>
             </div>
