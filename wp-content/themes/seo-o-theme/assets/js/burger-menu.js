@@ -28,6 +28,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const close = () => {
     header.classList.remove("is-open");
     document.body.classList.remove("menu-lock");
+    document.querySelectorAll(".menu__item.submenu-open").forEach((el) => el.classList.remove("submenu-open"));
   };
 
   const toggle = () => {
@@ -52,8 +53,48 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Мобильное меню: первый клик — раскрыть подменю, второй — переход по ссылке
+  const mobileMenuList = document.querySelector(".header__menu.menu:has(.menu__header) .menu__list");
+  if (mobileMenuList) {
+    mobileMenuList.addEventListener("click", (e) => {
+      const link = e.target.closest("a");
+      if (!link) return;
+
+      const parentLi = link.closest(".menu__item.menu-item-has-children");
+      if (!parentLi) {
+        // Обычная ссылка или пункт второго уровня — закрываем меню
+        close();
+        return;
+      }
+
+      // Пункт первого уровня с подменю
+      const submenu = parentLi.querySelector(":scope > .sub-menu");
+      if (!submenu) return;
+
+      e.preventDefault();
+      const isOpen = parentLi.classList.contains("submenu-open");
+
+      if (isOpen) {
+        // Второй клик — переход по ссылке
+        parentLi.classList.remove("submenu-open");
+        window.location.href = link.getAttribute("href") || "#";
+      } else {
+        // Первый клик — раскрыть подменю
+        document.querySelectorAll(".menu__item.submenu-open").forEach((el) => {
+          if (el !== parentLi) el.classList.remove("submenu-open");
+        });
+        parentLi.classList.add("submenu-open");
+      }
+    });
+  }
+
   menuLinks.forEach(link => {
     link.addEventListener("click", () => {
+      // Первый клик по родителю с подменю — не закрывать (раскрытие подменю)
+      const parentLi = link.closest(".menu__item.menu-item-has-children");
+      if (parentLi && link.parentElement === parentLi && !parentLi.classList.contains("submenu-open")) {
+        return;
+      }
       close();
     });
   });
