@@ -55,6 +55,14 @@
   flex-direction: column;
   gap: 0.52vw;
 }
+.status_block_red .content .final_description {
+  color: #fff;
+  font-family: Unbounded;
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: normal;
+}
+
 .status_block_yellow,
 .status_block_green {
   .content {
@@ -72,6 +80,48 @@
 /* При открытии */
 .status_block.active .content {
   display: flex;
+}
+
+/* ==== Аккордеон только для мобилки ==== */
+@media (max-width: 768px) {
+  .status .status_block {
+    position: relative;
+    padding-right: 12vw;
+    cursor: pointer;
+
+    &::after {
+      content: "+";
+      position: absolute;
+      right: 5vw;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 6vw;
+      font-weight: 700;
+      opacity: 0.8;
+      transition: transform 0.3s ease;
+    }
+
+    &.active::after {
+      content: "−";
+    }
+  }
+
+  .status .status_block .content {
+    display: none !important;
+  }
+
+  .status .status_block.active .content {
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.52vw;
+
+    .description,
+    .final_description {
+      display: block !important;
+      width: 100%;
+    }
+  }
 }
 
 /* ==== Мобильный режим ==== */
@@ -100,6 +150,10 @@
     gap: 2vw;
   }
 
+  .status_block_red .content .final_description {
+    font-size: 3.5vw;
+  }
+
   .status_block_yellow,
   .status_block_green {
     .content {
@@ -107,12 +161,5 @@
         font-size: 3.5vw;
       }
     }
-  }
-
-  .status_block .content {
-    display: none; /* скрыт по умолчанию */
-  }
-  .status_block.active .content {
-    display: flex; /* показывается при активе */
   }
 }

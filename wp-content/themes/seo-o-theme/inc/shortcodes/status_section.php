@@ -1,7 +1,29 @@
 <?php
 
 add_shortcode('services_status_block', function($atts, $content = null) {
-    return '<div class="_container"><div class="status">' . br_clean($content) . '</div></div>';
+    return '<div class="_container"><div class="status">' . br_clean($content) . '</div></div>
+    <script>
+    (function() {
+        function initAccordion() {
+            var blocks = document.querySelectorAll(\'.status .status_block\');
+            blocks.forEach(function(block) {
+                block.addEventListener(\'click\', function() {
+                    if (window.innerWidth <= 768) this.classList.toggle(\'active\');
+                });
+            });
+        }
+        if (document.readyState === \'loading\') {
+            document.addEventListener(\'DOMContentLoaded\', initAccordion);
+        } else {
+            setTimeout(initAccordion, 0);
+        }
+        window.addEventListener(\'resize\', function() {
+            if (window.innerWidth > 768) {
+                document.querySelectorAll(\'.status_block.active\').forEach(function(b) { b.classList.remove(\'active\'); });
+            }
+        });
+    })();
+    </script>';
 });
 
 add_shortcode('smpl_screen_red', function($atts, $content = null) {
