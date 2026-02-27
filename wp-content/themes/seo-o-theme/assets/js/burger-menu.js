@@ -63,4 +63,30 @@ document.addEventListener("DOMContentLoaded", () => {
       close();
     }
   });
+
+  // Mobile: hide header on scroll down, show on scroll up
+  const MOBILE_BREAKPOINT = 768;
+  let lastScrollY = window.scrollY;
+  let ticking = false;
+
+  const updateHeaderVisibility = () => {
+    if (window.innerWidth > MOBILE_BREAKPOINT) return;
+    if (header.classList.contains("is-open")) return;
+
+    const scrollY = window.scrollY;
+    if (scrollY > lastScrollY && scrollY > 50) {
+      header.classList.add("header--hidden");
+    } else {
+      header.classList.remove("header--hidden");
+    }
+    lastScrollY = scrollY;
+    ticking = false;
+  };
+
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      requestAnimationFrame(updateHeaderVisibility);
+      ticking = true;
+    }
+  }, { passive: true });
 });

@@ -78,7 +78,7 @@
 
         <div class="footer__contact footer-contact">
           <div class="footer_tel-list">
-            <div class="footer_phone">+7 950 853 17 84</div>
+            <div class="footer_phone"><a href="tel:<?php echo esc_attr(get_option('topland_phone')); ?>"><?php echo esc_html(get_option('topland_phone')); ?></a></div>
             <div class="work_time">пн-пт с 9:00 до 18:00</div>
           </div>
 

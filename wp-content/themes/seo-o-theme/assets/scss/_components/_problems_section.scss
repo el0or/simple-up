@@ -224,14 +224,13 @@
 @media (max-width: 768px) {
   .problems {
     padding: var.$section-space-y-mobile 0;
+    overflow-x: hidden;
 
     &__title {
       font-size: 6vw;
       text-align: center;
       margin-bottom: 6vw;
     }
-
-    overflow-x: hidden;
 
     &__grid.problems-swiper {
       width: 100vw;
