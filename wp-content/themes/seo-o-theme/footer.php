@@ -5,9 +5,11 @@
     <div class="footer__body">
       <div class="footer_left-side">
         <div class="footer__logo">
+          <?php if (!is_front_page()) : ?><a href="<?php echo esc_url(home_url('/')); ?>" class="footer__logo-link"><?php endif; ?>
           <div class="logo_text">
             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
           </div>
+          <?php if (!is_front_page()) : ?></a><?php endif; ?>
         </div>
 
         <div class="social_rights_container">

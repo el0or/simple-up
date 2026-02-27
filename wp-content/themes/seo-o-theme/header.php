@@ -16,7 +16,7 @@
             <!-- Desktop Version -->
             <div class="header__container _container xs-hide">
                 <div class="header_wrapper">
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
@@ -63,7 +63,7 @@
                     <div class="header__burger">
                         <span></span>
                     </div>
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
@@ -87,7 +87,7 @@
                     <div class="menu__close">
                         <span></span>
                     </div>
-                    <div class="header__logo" style="cursor: pointer" onclick="window.location.href='/'">
+                    <div class="header__logo<?php echo !is_front_page() ? '" style="cursor: pointer" onclick="window.location.href=\'/\'"' : '"'; ?>>
                         <div class="logo_text">
                             <img src="<?php echo get_template_directory_uri() ?>/assets/img/SimpleUp.svg" alt="SimpleUp">
                         </div>
